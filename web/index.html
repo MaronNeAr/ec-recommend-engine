@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>序贯推荐实验台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#compare">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>序贯推荐实验台</span>
+      </a>
+      <nav class="header-nav" aria-label="页面导航">
+        <a href="#compare">推荐对比</a>
+        <a href="#training">训练回放</a>
+      </nav>
+      <div class="dataset-status" id="dataset-status">正在载入仿真数据</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="lead" id="compare" aria-labelledby="compare-title">
+      <div class="section-heading">
+        <div>
+          <h1 id="compare-title">推荐策略对比</h1>
+          <p>两种策略共享当前用户状态。点击「曝光」可观察反馈、品类疲劳和下一步推荐。</p>
+        </div>
+      </div>
+
+      <p class="app-error" id="app-error" role="alert" hidden></p>
+
+      <form class="panel session-controls" id="session-form" aria-label="会话设置">
+        <label class="field" for="user-select">
+          <span>虚拟用户</span>
+          <select id="user-select" disabled></select>
+        </label>
+        <label class="field" for="seed-input">
+          <span>反馈种子</span>
+          <input id="seed-input" type="number" min="0" max="2147483647" step="1" value="42" required disabled>
+        </label>
+        <label class="field" for="left-algorithm">
+          <span>左侧策略</span>
+          <select id="left-algorithm" disabled></select>
+        </label>
+        <label class="field" for="right-algorithm">
+          <span>右侧策略</span>
+          <select id="right-algorithm" disabled></select>
+        </label>
+        <div class="control-actions">
+          <button class="button primary" id="reset-button" type="submit" disabled>重开会话</button>
+        </div>
+      </form>
+
+      <div class="session-summary" aria-label="当前会话指标">
+        <div class="stat-card">
+          <span class="stat-label">曝光进度</span>
+          <span class="stat-value" id="session-step">—</span>
+          <progress class="session-progress" id="session-progress" aria-label="曝光进度" max="20" value="0"></progress>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">累计点击</span>
+          <span class="stat-value" id="session-clicks">—</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">可选商品</span>
+          <span class="stat-value" id="session-remaining">—</span>
+        </div>
+      </div>
+
+      <div class="session-status">
+        <p class="session-feedback" id="session-feedback" role="status">正在载入推荐。</p>
+        <span class="ranking-overlap" id="ranking-overlap" hidden></span>
+      </div>
+      <div class="ranking-grid" id="rankings" aria-label="两种算法的 Top-5 推荐"></div>
+
+      <section class="panel fatigue-panel" aria-labelledby="fatigue-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="fatigue-title">当前品类疲劳</h2>
+            <p>同类商品连续曝光会提高疲劳，降低后续点击概率。</p>
+          </div>
+        </div>
+        <div class="fatigue-grid" id="fatigue-grid"></div>
+      </section>
+    </section>
+
+    <section class="training-section" id="training" aria-labelledby="training-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="training-title">训练指标回放</h2>
+          <p id="training-context">正在载入训练日志。</p>
+        </div>
+      </div>
+      <div class="panel training-panel">
+        <div class="chart-toolbar">
+          <div class="metric-switch" aria-label="训练指标">
+            <button class="metric-button" data-metric="mean_episode_return" aria-pressed="true" type="button">平均回报</button>
+            <button class="metric-button" data-metric="mean_policy_entropy" aria-pressed="false" type="button">策略熵</button>
+          </div>
+          <button class="button secondary" id="play-button" type="button" disabled>播放</button>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="training-chart" role="img" aria-label="训练指标曲线">此浏览器不支持绘制曲线。</canvas>
+        </div>
+        <div class="chart-legend" id="chart-legend" aria-label="当前更新的指标值"></div>
+        <div class="playback">
+          <label for="training-range">训练更新</label>
+          <input id="training-range" type="range" min="1" max="120" value="120" disabled>
+          <output id="training-position" for="training-range">—</output>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">商品目录源自 UCI Online Retail 数据集，用户和点击反馈由仿真环境生成。</div>
+  </footer>
+</body>
+</html>

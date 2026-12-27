@@ -1,0 +1,30 @@
+{
+  "algorithm": "ppo",
+  "seed": 46,
+  "split_seed": 2026,
+  "evaluation_seed": 2027,
+  "hidden_size": 64,
+  "architecture": "catalog-feature categorical actor and separate scalar critic; two Tanh hidden layers each",
+  "horizon": 20,
+  "items": 240,
+  "train_users": 480,
+  "evaluation_users": 120,
+  "updates": 120,
+  "episodes_per_update": 12,
+  "environment_steps": 28800,
+  "gamma": 0.99,
+  "entropy_coef": 0.01,
+  "actor_lr": 0.001,
+  "critic_lr": 0.001,
+  "algorithm_options": {
+    "epochs": 4,
+    "minibatch_size": 128,
+    "clip_epsilon": 0.2,
+    "gae_lambda": 0.95
+  },
+  "dataset_sha256": "435661ec661c66c547e6a162a5ec8dfe80339c6b7e4f14b777de51268c03296e",
+  "torch_version": "2.9.1",
+  "initial_holdout_mean_episode_return": 4.466666666666667,
+  "final_holdout_mean_episode_return": 11.991666666666667,
+  "final_holdout_mean_step_reward": 0.5995833333333334
+}

@@ -1,0 +1,9299 @@
+{
+  "source": {
+    "name": "Online Retail",
+    "creator": "Daqing Chen",
+    "publisher": "UCI Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/352/online%2Bretail",
+    "doi": "10.24432/C5BW33",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "data_rows": "first 12000 worksheet rows after the header",
+    "input_columns": [
+      "InvoiceNo",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "UnitPrice",
+      "CustomerID"
+    ],
+    "input_rows_sha256": "ffe38ad06cb5a97a8d3f396c1d7a2dc0fd7c822744a092df6a45b78bd04669dd"
+  },
+  "generation": {
+    "seed": 42,
+    "items_per_category": 30,
+    "eligible_products_by_category": {
+      "节庆用品": 148,
+      "玩具游戏": 35,
+      "灯饰香氛": 121,
+      "饰品配件": 33,
+      "厨房餐具": 164,
+      "文具纸品": 111,
+      "收纳包袋": 155,
+      "家居装饰": 99
+    },
+    "unique_buyers_by_category": {
+      "节庆用品": 182,
+      "玩具游戏": 86,
+      "灯饰香氛": 161,
+      "饰品配件": 12,
+      "厨房餐具": 189,
+      "文具纸品": 137,
+      "收纳包袋": 210,
+      "家居装饰": 138
+    }
+  },
+  "categories": [
+    "节庆用品",
+    "玩具游戏",
+    "灯饰香氛",
+    "饰品配件",
+    "厨房餐具",
+    "文具纸品",
+    "收纳包袋",
+    "家居装饰"
+  ],
+  "items": [
+    {
+      "item_id": "22086",
+      "category": "节庆用品",
+      "quality": 0.95,
+      "title": "PAPER CHAIN KIT 50'S CHRISTMAS"
+    },
+    {
+      "item_id": "22910",
+      "category": "节庆用品",
+      "quality": 0.91053,
+      "title": "PAPER CHAIN KIT VINTAGE CHRISTMAS"
+    },
+    {
+      "item_id": "22941",
+      "category": "节庆用品",
+      "quality": 0.696993,
+      "title": "CHRISTMAS LIGHTS 10 REINDEER"
+    },
+    {
+      "item_id": "22952",
+      "category": "节庆用品",
+      "quality": 0.696993,
+      "title": "60 CAKE CASES VINTAGE CHRISTMAS"
+    },
+    {
+      "item_id": "22940",
+      "category": "节庆用品",
+      "quality": 0.681036,
+      "title": "FELTCRAFT CHRISTMAS FAIRY"
+    },
+    {
+      "item_id": "22144",
+      "category": "节庆用品",
+      "quality": 0.646706,
+      "title": "CHRISTMAS CRAFT LITTLE FRIENDS"
+    },
+    {
+      "item_id": "22909",
+      "category": "节庆用品",
+      "quality": 0.646706,
+      "title": "SET OF 20 VINTAGE CHRISTMAS NAPKINS"
+    },
+    {
+      "item_id": "22943",
+      "category": "节庆用品",
+      "quality": 0.608554,
+      "title": "CHRISTMAS LIGHTS 10 VINTAGE BAUBLES"
+    },
+    {
+      "item_id": "85049A",
+      "category": "节庆用品",
+      "quality": 0.587759,
+      "title": "TRADITIONAL CHRISTMAS RIBBONS"
+    },
+    {
+      "item_id": "22141",
+      "category": "节庆用品",
+      "quality": 0.565622,
+      "title": "CHRISTMAS CRAFT TREE TOP ANGEL"
+    },
+    {
+      "item_id": "22812",
+      "category": "节庆用品",
+      "quality": 0.541956,
+      "title": "PACK 3 BOXES CHRISTMAS PANNETONE"
+    },
+    {
+      "item_id": "21098",
+      "category": "节庆用品",
+      "quality": 0.516536,
+      "title": "CHRISTMAS TOILET ROLL"
+    },
+    {
+      "item_id": "22577",
+      "category": "节庆用品",
+      "quality": 0.48908,
+      "title": "WOODEN HEART CHRISTMAS SCANDINAVIAN"
+    },
+    {
+      "item_id": "22595",
+      "category": "节庆用品",
+      "quality": 0.48908,
+      "title": "CHRISTMAS GINGHAM HEART"
+    },
+    {
+      "item_id": "22733",
+      "category": "节庆用品",
+      "quality": 0.48908,
+      "title": "3D TRADITIONAL CHRISTMAS STICKERS"
+    },
+    {
+      "item_id": "22739",
+      "category": "节庆用品",
+      "quality": 0.48908,
+      "title": "RIBBON REEL CHRISTMAS SOCK BAUBLE"
+    },
+    {
+      "item_id": "22130",
+      "category": "节庆用品",
+      "quality": 0.459234,
+      "title": "PARTY CONE CHRISTMAS DECORATION"
+    },
+    {
+      "item_id": "22142",
+      "category": "节庆用品",
+      "quality": 0.459234,
+      "title": "CHRISTMAS CRAFT WHITE FAIRY"
+    },
+    {
+      "item_id": "22579",
+      "category": "节庆用品",
+      "quality": 0.459234,
+      "title": "WOODEN TREE CHRISTMAS SCANDINAVIAN"
+    },
+    {
+      "item_id": "22731",
+      "category": "节庆用品",
+      "quality": 0.459234,
+      "title": "3D CHRISTMAS STAMPS STICKERS"
+    },
+    {
+      "item_id": "22737",
+      "category": "节庆用品",
+      "quality": 0.459234,
+      "title": "RIBBON REEL CHRISTMAS PRESENT"
+    },
+    {
+      "item_id": "22818",
+      "category": "节庆用品",
+      "quality": 0.459234,
+      "title": "CARD CHRISTMAS VILLAGE"
+    },
+    {
+      "item_id": "21506",
+      "category": "节庆用品",
+      "quality": 0.426541,
+      "title": "FANCY FONT BIRTHDAY CARD,"
+    },
+    {
+      "item_id": "22571",
+      "category": "节庆用品",
+      "quality": 0.426541,
+      "title": "ROCKING HORSE RED CHRISTMAS"
+    },
+    {
+      "item_id": "22574",
+      "category": "节庆用品",
+      "quality": 0.426541,
+      "title": "HEART WOODEN CHRISTMAS DECORATION"
+    },
+    {
+      "item_id": "22578",
+      "category": "节庆用品",
+      "quality": 0.426541,
+      "title": "WOODEN STAR CHRISTMAS SCANDINAVIAN"
+    },
+    {
+      "item_id": "21121",
+      "category": "节庆用品",
+      "quality": 0.390401,
+      "title": "SET/10 RED POLKADOT PARTY CANDLES"
+    },
+    {
+      "item_id": "22187",
+      "category": "节庆用品",
+      "quality": 0.390401,
+      "title": "GREEN CHRISTMAS TREE CARD HOLDER"
+    },
+    {
+      "item_id": "22576",
+      "category": "节庆用品",
+      "quality": 0.390401,
+      "title": "SWALLOW WOODEN CHRISTMAS DECORATION"
+    },
+    {
+      "item_id": "20668",
+      "category": "节庆用品",
+      "quality": 0.35,
+      "title": "DISCO BALL CHRISTMAS DECORATION"
+    },
+    {
+      "item_id": "21790",
+      "category": "玩具游戏",
+      "quality": 0.95,
+      "title": "VINTAGE SNAP CARDS"
+    },
+    {
+      "item_id": "21791",
+      "category": "玩具游戏",
+      "quality": 0.95,
+      "title": "VINTAGE HEADS AND TAILS CARD GAME"
+    },
+    {
+      "item_id": "22750",
+      "category": "玩具游戏",
+      "quality": 0.95,
+      "title": "FELTCRAFT PRINCESS LOLA DOLL"
+    },
+    {
+      "item_id": "21892",
+      "category": "玩具游戏",
+      "quality": 0.846887,
+      "title": "TRADITIONAL WOODEN CATCH CUP GAME"
+    },
+    {
+      "item_id": "22749",
+      "category": "玩具游戏",
+      "quality": 0.815699,
+      "title": "FELTCRAFT PRINCESS CHARLOTTE DOLL"
+    },
+    {
+      "item_id": "21891",
+      "category": "玩具游戏",
+      "quality": 0.781538,
+      "title": "TRADITIONAL WOODEN SKIPPING ROPE"
+    },
+    {
+      "item_id": "22271",
+      "category": "玩具游戏",
+      "quality": 0.743773,
+      "title": "FELTCRAFT DOLL ROSIE"
+    },
+    {
+      "item_id": "22274",
+      "category": "玩具游戏",
+      "quality": 0.743773,
+      "title": "FELTCRAFT DOLL EMILY"
+    },
+    {
+      "item_id": "22273",
+      "category": "玩具游戏",
+      "quality": 0.701557,
+      "title": "FELTCRAFT DOLL MOLLY"
+    },
+    {
+      "item_id": "22751",
+      "category": "玩具游戏",
+      "quality": 0.701557,
+      "title": "FELTCRAFT PRINCESS OLIVIA DOLL"
+    },
+    {
+      "item_id": "22272",
+      "category": "玩具游戏",
+      "quality": 0.653695,
+      "title": "FELTCRAFT DOLL MARIA"
+    },
+    {
+      "item_id": "21033",
+      "category": "玩具游戏",
+      "quality": 0.598443,
+      "title": "JUMBO BAG CHARLIE AND LOLA TOYS"
+    },
+    {
+      "item_id": "21913",
+      "category": "玩具游戏",
+      "quality": 0.598443,
+      "title": "VINTAGE SEASIDE JIGSAW PUZZLES"
+    },
+    {
+      "item_id": "21055",
+      "category": "玩具游戏",
+      "quality": 0.533094,
+      "title": "TOOL BOX SOFT TOY"
+    },
+    {
+      "item_id": "22380",
+      "category": "玩具游戏",
+      "quality": 0.533094,
+      "title": "TOY TIDY SPACEBOY"
+    },
+    {
+      "item_id": "84508B",
+      "category": "玩具游戏",
+      "quality": 0.533094,
+      "title": "STRIPES DESIGN TEDDY"
+    },
+    {
+      "item_id": "84558A",
+      "category": "玩具游戏",
+      "quality": 0.533094,
+      "title": "3D DOG PICTURE PLAYING CARDS"
+    },
+    {
+      "item_id": "21056",
+      "category": "玩具游戏",
+      "quality": 0.453113,
+      "title": "DOCTOR'S BAG SOFT TOY"
+    },
+    {
+      "item_id": "21703",
+      "category": "玩具游戏",
+      "quality": 0.453113,
+      "title": "BAG 125G SWIRLY MARBLES"
+    },
+    {
+      "item_id": "21705",
+      "category": "玩具游戏",
+      "quality": 0.453113,
+      "title": "BAG 500G SWIRLY MARBLES"
+    },
+    {
+      "item_id": "22381",
+      "category": "玩具游戏",
+      "quality": 0.453113,
+      "title": "TOY TIDY PINK POLKADOT"
+    },
+    {
+      "item_id": "20711",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "JUMBO BAG TOYS"
+    },
+    {
+      "item_id": "21054",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "NURSE'S BAG SOFT TOY"
+    },
+    {
+      "item_id": "21704",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "BAG 250G SWIRLY MARBLES"
+    },
+    {
+      "item_id": "22175",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "PINK OWL SOFT TOY"
+    },
+    {
+      "item_id": "22176",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "BLUE OWL SOFT TOY"
+    },
+    {
+      "item_id": "22664",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "TOY TIDY DOLLY GIRL DESIGN"
+    },
+    {
+      "item_id": "84507C",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "BLUE CIRCLES DESIGN MONKEY DOLL"
+    },
+    {
+      "item_id": "84580",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "MOUSE TOY WITH PINK T-SHIRT"
+    },
+    {
+      "item_id": "84581",
+      "category": "玩具游戏",
+      "quality": 0.35,
+      "title": "DOG TOY WITH PINK CROCHET SKIRT"
+    },
+    {
+      "item_id": "85123A",
+      "category": "灯饰香氛",
+      "quality": 0.95,
+      "title": "WHITE HANGING HEART T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "22969",
+      "category": "灯饰香氛",
+      "quality": 0.790327,
+      "title": "HOMEMADE JAM SCENTED CANDLES"
+    },
+    {
+      "item_id": "21733",
+      "category": "灯饰香氛",
+      "quality": 0.75,
+      "title": "RED HANGING HEART T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "84347",
+      "category": "灯饰香氛",
+      "quality": 0.666993,
+      "title": "ROTATING SILVER ANGELS T-LIGHT HLDR"
+    },
+    {
+      "item_id": "22810",
+      "category": "灯饰香氛",
+      "quality": 0.647085,
+      "title": "SET OF 6 T-LIGHTS SNOWMEN"
+    },
+    {
+      "item_id": "21326",
+      "category": "灯饰香氛",
+      "quality": 0.625702,
+      "title": "AGED GLASS SILVER T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "22809",
+      "category": "灯饰香氛",
+      "quality": 0.602607,
+      "title": "SET OF 6 T-LIGHTS SANTA"
+    },
+    {
+      "item_id": "71477",
+      "category": "灯饰香氛",
+      "quality": 0.55,
+      "title": "COLOUR GLASS. STAR T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "22791",
+      "category": "灯饰香氛",
+      "quality": 0.519599,
+      "title": "T-LIGHT GLASS FLUTED ANTIQUE"
+    },
+    {
+      "item_id": "84970L",
+      "category": "灯饰香氛",
+      "quality": 0.519599,
+      "title": "SINGLE HEART ZINC T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "22784",
+      "category": "灯饰香氛",
+      "quality": 0.485614,
+      "title": "LANTERN CREAM GAZEBO"
+    },
+    {
+      "item_id": "84945",
+      "category": "灯饰香氛",
+      "quality": 0.485614,
+      "title": "MULTI COLOUR SILVER T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "22180",
+      "category": "灯饰香氛",
+      "quality": 0.447085,
+      "title": "RETROSPOT LAMP"
+    },
+    {
+      "item_id": "84755",
+      "category": "灯饰香氛",
+      "quality": 0.447085,
+      "title": "COLOUR GLASS T-LIGHT HOLDER HANGING"
+    },
+    {
+      "item_id": "84970S",
+      "category": "灯饰香氛",
+      "quality": 0.447085,
+      "title": "HANGING HEART ZINC T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "85231B",
+      "category": "灯饰香氛",
+      "quality": 0.447085,
+      "title": "CINAMMON SET OF 9 T-LIGHTS"
+    },
+    {
+      "item_id": "21730",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "GLASS STAR FROSTED T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "72802B",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "OCEAN SCENT CANDLE IN JEWELLED BOX"
+    },
+    {
+      "item_id": "72802C",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "VANILLA SCENT CANDLE JEWELLED BOX"
+    },
+    {
+      "item_id": "72807C",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "SET/3 VANILLA SCENTED CANDLE IN BOX"
+    },
+    {
+      "item_id": "84832",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "ZINC WILLIE WINKIE CANDLE STICK"
+    },
+    {
+      "item_id": "84949",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "SILVER HANGING T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "85038",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "6 CHOCOLATE LOVE HEART T-LIGHTS"
+    },
+    {
+      "item_id": "85174",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "S/4 CACTI CANDLES"
+    },
+    {
+      "item_id": "85231G",
+      "category": "灯饰香氛",
+      "quality": 0.402607,
+      "title": "ORANGE SCENTED SET/9 T-LIGHTS"
+    },
+    {
+      "item_id": "21125",
+      "category": "灯饰香氛",
+      "quality": 0.35,
+      "title": "SET 6 FOOTBALL CELEBRATION CANDLES"
+    },
+    {
+      "item_id": "21494",
+      "category": "灯饰香氛",
+      "quality": 0.35,
+      "title": "ROTATING LEAVES T-LIGHT HOLDER"
+    },
+    {
+      "item_id": "22464",
+      "category": "灯饰香氛",
+      "quality": 0.35,
+      "title": "HANGING METAL HEART LANTERN"
+    },
+    {
+      "item_id": "22465",
+      "category": "灯饰香氛",
+      "quality": 0.35,
+      "title": "HANGING METAL STAR LANTERN"
+    },
+    {
+      "item_id": "22792",
+      "category": "灯饰香氛",
+      "quality": 0.35,
+      "title": "FLUTED ANTIQUE CANDLE HOLDER"
+    },
+    {
+      "item_id": "90082B",
+      "category": "饰品配件",
+      "quality": 0.95,
+      "title": "DIAMANTE BOW BROOCH RED COLOUR"
+    },
+    {
+      "item_id": "90082D",
+      "category": "饰品配件",
+      "quality": 0.95,
+      "title": "DIAMANTE BOW BROOCH BLACK COLOUR"
+    },
+    {
+      "item_id": "90175C",
+      "category": "饰品配件",
+      "quality": 0.95,
+      "title": "BLUE GLASS CHUNKY CHARM BRACELET"
+    },
+    {
+      "item_id": "90195B",
+      "category": "饰品配件",
+      "quality": 0.95,
+      "title": "BLACK GEMSTONE BRACELET"
+    },
+    {
+      "item_id": "21650",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "ASSORTED TUTTI FRUTTI BRACELET"
+    },
+    {
+      "item_id": "21829",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "DINOSAUR KEYRINGS ASSORTED"
+    },
+    {
+      "item_id": "22299",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "PIG KEYRING WITH LIGHT & SOUND"
+    },
+    {
+      "item_id": "90062",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "CARNIVAL BRACELET"
+    },
+    {
+      "item_id": "90081A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "LILY BROOCH AMETHYST COLOUR"
+    },
+    {
+      "item_id": "90082A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "DIAMANTE BOW BROOCH GREEN COLOUR"
+    },
+    {
+      "item_id": "90094",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "NECKLACE+BRACELET SET FRUIT SALAD"
+    },
+    {
+      "item_id": "90151",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "SILVER/NATURAL SHELL NECKLACE"
+    },
+    {
+      "item_id": "90152B",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "BLUE/GREEN SHELL NECKLACE W PENDANT"
+    },
+    {
+      "item_id": "90175A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "WHITE GLASS CHUNKY CHARM BRACELET"
+    },
+    {
+      "item_id": "90177C",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "DROP DIAMANTE EARRINGS CRYSTAL"
+    },
+    {
+      "item_id": "90178A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "AMBER CHUNKY GLASS+BEAD NECKLACE"
+    },
+    {
+      "item_id": "90180A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "BLACK+WHITE NECKLACE W TASSEL"
+    },
+    {
+      "item_id": "90186A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "AMETHYST HOOP EARRING FLORAL LEAF"
+    },
+    {
+      "item_id": "90195A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "PURPLE GEMSTONE BRACELET"
+    },
+    {
+      "item_id": "90196A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "PURPLE GEMSTONE NECKLACE 45CM"
+    },
+    {
+      "item_id": "90196B",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "BLACK GEMSTONE NECKLACE 45CM"
+    },
+    {
+      "item_id": "90198B",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "VINTAGE ROSE BEAD BRACELET BLACK"
+    },
+    {
+      "item_id": "90199A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "5 STRAND GLASS NECKLACE BLACK"
+    },
+    {
+      "item_id": "90199C",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "5 STRAND GLASS NECKLACE CRYSTAL"
+    },
+    {
+      "item_id": "90200A",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "PURPLE SWEETHEART BRACELET"
+    },
+    {
+      "item_id": "90200B",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "BLACK SWEETHEART BRACELET"
+    },
+    {
+      "item_id": "90200C",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "BLUE SWEETHEART BRACELET"
+    },
+    {
+      "item_id": "90200D",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "PINK SWEETHEART BRACELET"
+    },
+    {
+      "item_id": "90200E",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "GREEN SWEETHEART BRACELET"
+    },
+    {
+      "item_id": "90214J",
+      "category": "饰品配件",
+      "quality": 0.35,
+      "title": "LETTER \"J\" BLING KEY RING"
+    },
+    {
+      "item_id": "21212",
+      "category": "厨房餐具",
+      "quality": 0.95,
+      "title": "PACK OF 72 RETROSPOT CAKE CASES"
+    },
+    {
+      "item_id": "20914",
+      "category": "厨房餐具",
+      "quality": 0.79325,
+      "title": "SET/5 RED RETROSPOT LID GLASS BOWLS"
+    },
+    {
+      "item_id": "20725",
+      "category": "厨房餐具",
+      "quality": 0.717931,
+      "title": "LUNCH BAG RED RETROSPOT"
+    },
+    {
+      "item_id": "20726",
+      "category": "厨房餐具",
+      "quality": 0.717931,
+      "title": "LUNCH BAG WOODLAND"
+    },
+    {
+      "item_id": "21080",
+      "category": "厨房餐具",
+      "quality": 0.717931,
+      "title": "SET/20 RED RETROSPOT PAPER NAPKINS"
+    },
+    {
+      "item_id": "20728",
+      "category": "厨房餐具",
+      "quality": 0.67666,
+      "title": "LUNCH BAG CARS BLUE"
+    },
+    {
+      "item_id": "21977",
+      "category": "厨房餐具",
+      "quality": 0.67666,
+      "title": "PACK OF 60 PINK PAISLEY CAKE CASES"
+    },
+    {
+      "item_id": "22383",
+      "category": "厨房餐具",
+      "quality": 0.67666,
+      "title": "LUNCH BAG SUKI DESIGN"
+    },
+    {
+      "item_id": "22659",
+      "category": "厨房餐具",
+      "quality": 0.67666,
+      "title": "LUNCH BOX I LOVE LONDON"
+    },
+    {
+      "item_id": "22988",
+      "category": "厨房餐具",
+      "quality": 0.67666,
+      "title": "SOLDIERS EGG CUP"
+    },
+    {
+      "item_id": "84991",
+      "category": "厨房餐具",
+      "quality": 0.67666,
+      "title": "60 TEATIME FAIRY CAKE CASES"
+    },
+    {
+      "item_id": "20727",
+      "category": "厨房餐具",
+      "quality": 0.632541,
+      "title": "LUNCH BAG BLACK SKULL."
+    },
+    {
+      "item_id": "22382",
+      "category": "厨房餐具",
+      "quality": 0.632541,
+      "title": "LUNCH BAG SPACEBOY DESIGN"
+    },
+    {
+      "item_id": "22697",
+      "category": "厨房餐具",
+      "quality": 0.585151,
+      "title": "GREEN REGENCY TEACUP AND SAUCER"
+    },
+    {
+      "item_id": "22699",
+      "category": "厨房餐具",
+      "quality": 0.585151,
+      "title": "ROSES REGENCY TEACUP AND SAUCER"
+    },
+    {
+      "item_id": "21094",
+      "category": "厨房餐具",
+      "quality": 0.533966,
+      "title": "SET/6 RED SPOTTY PAPER PLATES"
+    },
+    {
+      "item_id": "22629",
+      "category": "厨房餐具",
+      "quality": 0.478324,
+      "title": "SPACEBOY LUNCH BOX"
+    },
+    {
+      "item_id": "22630",
+      "category": "厨房餐具",
+      "quality": 0.478324,
+      "title": "DOLLY GIRL LUNCH BOX"
+    },
+    {
+      "item_id": "22662",
+      "category": "厨房餐具",
+      "quality": 0.478324,
+      "title": "LUNCH BAG DOLLY GIRL DESIGN"
+    },
+    {
+      "item_id": "22972",
+      "category": "厨房餐具",
+      "quality": 0.478324,
+      "title": "CHILDREN'S SPACEBOY MUG"
+    },
+    {
+      "item_id": "84997B",
+      "category": "厨房餐具",
+      "quality": 0.478324,
+      "title": "RED 3 PIECE RETROSPOT CUTLERY SET"
+    },
+    {
+      "item_id": "21086",
+      "category": "厨房餐具",
+      "quality": 0.417375,
+      "title": "SET/6 RED SPOTTY PAPER CUPS"
+    },
+    {
+      "item_id": "21213",
+      "category": "厨房餐具",
+      "quality": 0.417375,
+      "title": "PACK OF 72 SKULL CAKE CASES"
+    },
+    {
+      "item_id": "22384",
+      "category": "厨房餐具",
+      "quality": 0.417375,
+      "title": "LUNCH BAG PINK POLKADOT"
+    },
+    {
+      "item_id": "22956",
+      "category": "厨房餐具",
+      "quality": 0.417375,
+      "title": "36 FOIL HEART CAKE CASES"
+    },
+    {
+      "item_id": "22974",
+      "category": "厨房餐具",
+      "quality": 0.417375,
+      "title": "CHILDRENS DOLLY GIRL MUG"
+    },
+    {
+      "item_id": "37370",
+      "category": "厨房餐具",
+      "quality": 0.417375,
+      "title": "RETRO COFFEE MUGS ASSORTED"
+    },
+    {
+      "item_id": "22301",
+      "category": "厨房餐具",
+      "quality": 0.35,
+      "title": "COFFEE MUG CAT + BIRD DESIGN"
+    },
+    {
+      "item_id": "22352",
+      "category": "厨房餐具",
+      "quality": 0.35,
+      "title": "LUNCH BOX WITH CUTLERY RETROSPOT"
+    },
+    {
+      "item_id": "84992",
+      "category": "厨房餐具",
+      "quality": 0.35,
+      "title": "72 SWEETHEART FAIRY CAKE CASES"
+    },
+    {
+      "item_id": "22585",
+      "category": "文具纸品",
+      "quality": 0.95,
+      "title": "PACK OF 6 BIRDY GIFT TAGS"
+    },
+    {
+      "item_id": "20975",
+      "category": "文具纸品",
+      "quality": 0.825489,
+      "title": "12 PENCILS SMALL TUBE RED RETROSPOT"
+    },
+    {
+      "item_id": "20974",
+      "category": "文具纸品",
+      "quality": 0.795628,
+      "title": "12 PENCILS SMALL TUBE SKULL"
+    },
+    {
+      "item_id": "22759",
+      "category": "文具纸品",
+      "quality": 0.72891,
+      "title": "SET OF 3 NOTEBOOKS IN PARCEL"
+    },
+    {
+      "item_id": "22418",
+      "category": "文具纸品",
+      "quality": 0.691251,
+      "title": "10 COLOUR SPACEBOY PEN"
+    },
+    {
+      "item_id": "22983",
+      "category": "文具纸品",
+      "quality": 0.65,
+      "title": "CARD BILLBOARD FONT"
+    },
+    {
+      "item_id": "22188",
+      "category": "文具纸品",
+      "quality": 0.604399,
+      "title": "BLACK HEART CARD HOLDER"
+    },
+    {
+      "item_id": "22816",
+      "category": "文具纸品",
+      "quality": 0.604399,
+      "title": "CARD MOTORBIKE SANTA"
+    },
+    {
+      "item_id": "16237",
+      "category": "文具纸品",
+      "quality": 0.553422,
+      "title": "SLEEPING CAT ERASERS"
+    },
+    {
+      "item_id": "20973",
+      "category": "文具纸品",
+      "quality": 0.553422,
+      "title": "12 PENCIL SMALL TUBE WOODLAND"
+    },
+    {
+      "item_id": "22744",
+      "category": "文具纸品",
+      "quality": 0.553422,
+      "title": "MAKE YOUR OWN MONSOON CARD KIT"
+    },
+    {
+      "item_id": "20982",
+      "category": "文具纸品",
+      "quality": 0.495628,
+      "title": "12 PENCILS TALL TUBE SKULLS"
+    },
+    {
+      "item_id": "22716",
+      "category": "文具纸品",
+      "quality": 0.495628,
+      "title": "CARD CIRCUS PARADE"
+    },
+    {
+      "item_id": "22753",
+      "category": "文具纸品",
+      "quality": 0.495628,
+      "title": "SMALL YELLOW BABUSHKA NOTEBOOK"
+    },
+    {
+      "item_id": "85227",
+      "category": "文具纸品",
+      "quality": 0.495628,
+      "title": "SET OF 6 3D KIT CARDS FOR KIDS"
+    },
+    {
+      "item_id": "20977",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "36 PENCILS TUBE WOODLAND"
+    },
+    {
+      "item_id": "20978",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "36 PENCILS TUBE SKULLS"
+    },
+    {
+      "item_id": "22030",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "SWALLOWS GREETING CARD"
+    },
+    {
+      "item_id": "22186",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "RED STAR CARD HOLDER"
+    },
+    {
+      "item_id": "22713",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "CARD I LOVE LONDON"
+    },
+    {
+      "item_id": "22754",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "SMALL RED BABUSHKA NOTEBOOK"
+    },
+    {
+      "item_id": "22906",
+      "category": "文具纸品",
+      "quality": 0.42891,
+      "title": "12 MESSAGE CARDS WITH ENVELOPES"
+    },
+    {
+      "item_id": "20773",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "BLUE PAISLEY NOTEBOOK"
+    },
+    {
+      "item_id": "20979",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "36 PENCILS TUBE RED RETROSPOT"
+    },
+    {
+      "item_id": "20981",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "12 PENCILS TALL TUBE WOODLAND"
+    },
+    {
+      "item_id": "20983",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "12 PENCILS TALL TUBE RED RETROSPOT"
+    },
+    {
+      "item_id": "21504",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "SKULLS GREETING CARD"
+    },
+    {
+      "item_id": "21519",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "GIN & TONIC DIET GREETING CARD"
+    },
+    {
+      "item_id": "21677",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "HEARTS STICKERS"
+    },
+    {
+      "item_id": "21719",
+      "category": "文具纸品",
+      "quality": 0.35,
+      "title": "LOVELY BONBON STICKER SHEET"
+    },
+    {
+      "item_id": "85099B",
+      "category": "收纳包袋",
+      "quality": 0.95,
+      "title": "JUMBO BAG RED RETROSPOT"
+    },
+    {
+      "item_id": "22666",
+      "category": "收纳包袋",
+      "quality": 0.798187,
+      "title": "RECIPE BOX PANTRY YELLOW DESIGN"
+    },
+    {
+      "item_id": "22667",
+      "category": "收纳包袋",
+      "quality": 0.705068,
+      "title": "RECIPE BOX RETROSPOT"
+    },
+    {
+      "item_id": "20972",
+      "category": "收纳包袋",
+      "quality": 0.67054,
+      "title": "PINK CREAM FELT CRAFT TRINKET BOX"
+    },
+    {
+      "item_id": "22752",
+      "category": "收纳包袋",
+      "quality": 0.633918,
+      "title": "SET 7 BABUSHKA NESTING BOXES"
+    },
+    {
+      "item_id": "21915",
+      "category": "收纳包袋",
+      "quality": 0.594932,
+      "title": "RED HARMONICA IN BOX"
+    },
+    {
+      "item_id": "21931",
+      "category": "收纳包袋",
+      "quality": 0.594932,
+      "title": "JUMBO STORAGE BAG SUKI"
+    },
+    {
+      "item_id": "20967",
+      "category": "收纳包袋",
+      "quality": 0.553255,
+      "title": "GREY FLORAL FELTCRAFT SHOULDER BAG"
+    },
+    {
+      "item_id": "20971",
+      "category": "收纳包袋",
+      "quality": 0.553255,
+      "title": "PINK BLUE FELT CRAFT TRINKET BOX"
+    },
+    {
+      "item_id": "21232",
+      "category": "收纳包袋",
+      "quality": 0.553255,
+      "title": "STRAWBERRY CERAMIC TRINKET BOX"
+    },
+    {
+      "item_id": "21914",
+      "category": "收纳包袋",
+      "quality": 0.553255,
+      "title": "BLUE HARMONICA IN BOX"
+    },
+    {
+      "item_id": "21889",
+      "category": "收纳包袋",
+      "quality": 0.508488,
+      "title": "WOODEN BOX OF DOMINOES"
+    },
+    {
+      "item_id": "22386",
+      "category": "收纳包袋",
+      "quality": 0.508488,
+      "title": "JUMBO BAG PINK POLKADOT"
+    },
+    {
+      "item_id": "22968",
+      "category": "收纳包袋",
+      "quality": 0.508488,
+      "title": "ROSE COTTAGE KEEPSAKE BOX"
+    },
+    {
+      "item_id": "21259",
+      "category": "收纳包袋",
+      "quality": 0.460136,
+      "title": "VICTORIAN SEWING BOX SMALL"
+    },
+    {
+      "item_id": "21429",
+      "category": "收纳包袋",
+      "quality": 0.460136,
+      "title": "RED GINGHAM ROSE JEWELLERY BOX"
+    },
+    {
+      "item_id": "21430",
+      "category": "收纳包袋",
+      "quality": 0.460136,
+      "title": "SET/3 RED GINGHAM ROSE STORAGE BOX"
+    },
+    {
+      "item_id": "21258",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "VICTORIAN SEWING BOX LARGE"
+    },
+    {
+      "item_id": "21930",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "JUMBO STORAGE BAG SKULLS"
+    },
+    {
+      "item_id": "22326",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "ROUND SNACK BOXES SET OF4 WOODLAND"
+    },
+    {
+      "item_id": "22328",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "ROUND SNACK BOXES SET OF 4 FRUITS"
+    },
+    {
+      "item_id": "22379",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "RECYCLING BAG RETROSPOT"
+    },
+    {
+      "item_id": "22622",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "BOX OF VINTAGE ALPHABET BLOCKS"
+    },
+    {
+      "item_id": "22813",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "PACK 3 BOXES BIRD PANNETONE"
+    },
+    {
+      "item_id": "84692",
+      "category": "收纳包袋",
+      "quality": 0.407575,
+      "title": "BOX OF 24 COCKTAIL PARASOLS"
+    },
+    {
+      "item_id": "20724",
+      "category": "收纳包袋",
+      "quality": 0.35,
+      "title": "RED RETROSPOT CHARLOTTE BAG"
+    },
+    {
+      "item_id": "20970",
+      "category": "收纳包袋",
+      "quality": 0.35,
+      "title": "PINK FLORAL FELTCRAFT SHOULDER BAG"
+    },
+    {
+      "item_id": "22451",
+      "category": "收纳包袋",
+      "quality": 0.35,
+      "title": "SILK PURSE BABUSHKA RED"
+    },
+    {
+      "item_id": "22502",
+      "category": "收纳包袋",
+      "quality": 0.35,
+      "title": "PICNIC BASKET WICKER SMALL"
+    },
+    {
+      "item_id": "85099C",
+      "category": "收纳包袋",
+      "quality": 0.35,
+      "title": "JUMBO BAG BAROQUE BLACK WHITE"
+    },
+    {
+      "item_id": "22726",
+      "category": "家居装饰",
+      "quality": 0.95,
+      "title": "ALARM CLOCK BAKELIKE GREEN"
+    },
+    {
+      "item_id": "22727",
+      "category": "家居装饰",
+      "quality": 0.8823,
+      "title": "ALARM CLOCK BAKELIKE RED"
+    },
+    {
+      "item_id": "22730",
+      "category": "家居装饰",
+      "quality": 0.773137,
+      "title": "ALARM CLOCK BAKELIKE IVORY"
+    },
+    {
+      "item_id": "22158",
+      "category": "家居装饰",
+      "quality": 0.741276,
+      "title": "3 HEARTS HANGING DECORATION RUSTIC"
+    },
+    {
+      "item_id": "22728",
+      "category": "家居装饰",
+      "quality": 0.707054,
+      "title": "ALARM CLOCK BAKELIKE PINK"
+    },
+    {
+      "item_id": "21181",
+      "category": "家居装饰",
+      "quality": 0.670091,
+      "title": "PLEASE ONE PERSON METAL SIGN"
+    },
+    {
+      "item_id": "22729",
+      "category": "家居装饰",
+      "quality": 0.629909,
+      "title": "ALARM CLOCK BAKELIKE ORANGE"
+    },
+    {
+      "item_id": "22193",
+      "category": "家居装饰",
+      "quality": 0.585896,
+      "title": "RED DINER WALL CLOCK"
+    },
+    {
+      "item_id": "82580",
+      "category": "家居装饰",
+      "quality": 0.585896,
+      "title": "BATHROOM METAL SIGN"
+    },
+    {
+      "item_id": "21175",
+      "category": "家居装饰",
+      "quality": 0.537241,
+      "title": "GIN + TONIC DIET METAL SIGN"
+    },
+    {
+      "item_id": "22696",
+      "category": "家居装饰",
+      "quality": 0.537241,
+      "title": "WICKER WREATH LARGE"
+    },
+    {
+      "item_id": "22804",
+      "category": "家居装饰",
+      "quality": 0.537241,
+      "title": "CANDLEHOLDER PINK HANGING HEART"
+    },
+    {
+      "item_id": "21166",
+      "category": "家居装饰",
+      "quality": 0.48285,
+      "title": "COOK WITH WINE METAL SIGN"
+    },
+    {
+      "item_id": "21169",
+      "category": "家居装饰",
+      "quality": 0.48285,
+      "title": "YOU'RE CONFUSING ME METAL SIGN"
+    },
+    {
+      "item_id": "22192",
+      "category": "家居装饰",
+      "quality": 0.48285,
+      "title": "BLUE DINER WALL CLOCK"
+    },
+    {
+      "item_id": "85150",
+      "category": "家居装饰",
+      "quality": 0.48285,
+      "title": "LADIES & GENTLEMEN METAL SIGN"
+    },
+    {
+      "item_id": "21164",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "HOME SWEET HOME METAL SIGN"
+    },
+    {
+      "item_id": "21165",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "BEWARE OF THE CAT METAL SIGN"
+    },
+    {
+      "item_id": "21907",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "I'M ON HOLIDAY METAL SIGN"
+    },
+    {
+      "item_id": "22219",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "LOVEBIRD HANGING DECORATION WHITE"
+    },
+    {
+      "item_id": "22725",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "ALARM CLOCK BAKELIKE CHOCOLATE"
+    },
+    {
+      "item_id": "37449",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "CERAMIC CAKE STAND + HANGING CAKES"
+    },
+    {
+      "item_id": "82552",
+      "category": "家居装饰",
+      "quality": 0.421186,
+      "title": "WASHROOM METAL SIGN"
+    },
+    {
+      "item_id": "20829",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "GLITTER HANGING BUTTERFLY STRING"
+    },
+    {
+      "item_id": "21174",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "POTTERING IN THE SHED METAL SIGN"
+    },
+    {
+      "item_id": "21621",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "VINTAGE UNION JACK BUNTING"
+    },
+    {
+      "item_id": "22087",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "PAPER BUNTING WHITE LACE"
+    },
+    {
+      "item_id": "22090",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "PAPER BUNTING RETROSPOT"
+    },
+    {
+      "item_id": "22191",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "IVORY DINER WALL CLOCK"
+    },
+    {
+      "item_id": "22318",
+      "category": "家居装饰",
+      "quality": 0.35,
+      "title": "FIVE HEART HANGING DECORATION"
+    }
+  ],
+  "users": [
+    {
+      "user_id": "U0001",
+      "interests": [
+        0.621071,
+        0.228124,
+        0.407765,
+        0.386845,
+        0.462263,
+        0.793728,
+        0.297673,
+        0.160429
+      ]
+    },
+    {
+      "user_id": "U0002",
+      "interests": [
+        0.81805,
+        0.34073,
+        0.551096,
+        0.356243,
+        0.433301,
+        0.152275,
+        0.432037,
+        0.394349
+      ]
+    },
+    {
+      "user_id": "U0003",
+      "interests": [
+        0.182461,
+        0.183851,
+        0.630408,
+        0.361304,
+        0.432495,
+        0.405406,
+        0.33768,
+        0.825707
+      ]
+    },
+    {
+      "user_id": "U0004",
+      "interests": [
+        0.451597,
+        0.352073,
+        0.3966,
+        0.166039,
+        0.575595,
+        0.251286,
+        0.7702,
+        0.231477
+      ]
+    },
+    {
+      "user_id": "U0005",
+      "interests": [
+        0.279563,
+        0.223327,
+        0.595891,
+        0.477829,
+        0.376812,
+        0.78268,
+        0.209899,
+        0.405194
+      ]
+    },
+    {
+      "user_id": "U0006",
+      "interests": [
+        0.344932,
+        0.389615,
+        0.444998,
+        0.4216,
+        0.708582,
+        0.161235,
+        0.260409,
+        0.792197
+      ]
+    },
+    {
+      "user_id": "U0007",
+      "interests": [
+        0.379404,
+        0.288471,
+        0.699565,
+        0.310598,
+        0.242708,
+        0.23632,
+        0.346479,
+        0.866917
+      ]
+    },
+    {
+      "user_id": "U0008",
+      "interests": [
+        0.499138,
+        0.596324,
+        0.181818,
+        0.762706,
+        0.188377,
+        0.369606,
+        0.427228,
+        0.297756
+      ]
+    },
+    {
+      "user_id": "U0009",
+      "interests": [
+        0.489877,
+        0.451273,
+        0.154018,
+        0.402253,
+        0.606953,
+        0.33794,
+        0.243389,
+        0.77231
+      ]
+    },
+    {
+      "user_id": "U0010",
+      "interests": [
+        0.456549,
+        0.242186,
+        0.325205,
+        0.212528,
+        0.871794,
+        0.454681,
+        0.254456,
+        0.550568
+      ]
+    },
+    {
+      "user_id": "U0011",
+      "interests": [
+        0.422519,
+        0.335624,
+        0.1502,
+        0.263455,
+        0.531585,
+        0.475185,
+        0.811503,
+        0.441083
+      ]
+    },
+    {
+      "user_id": "U0012",
+      "interests": [
+        0.179979,
+        0.320097,
+        0.174224,
+        0.416211,
+        0.418042,
+        0.194937,
+        0.694487,
+        0.803011
+      ]
+    },
+    {
+      "user_id": "U0013",
+      "interests": [
+        0.338754,
+        0.564939,
+        0.220403,
+        0.774201,
+        0.498302,
+        0.377457,
+        0.303335,
+        0.331152
+      ]
+    },
+    {
+      "user_id": "U0014",
+      "interests": [
+        0.23054,
+        0.227076,
+        0.797601,
+        0.370886,
+        0.23013,
+        0.653796,
+        0.450872,
+        0.1748
+      ]
+    },
+    {
+      "user_id": "U0015",
+      "interests": [
+        0.613405,
+        0.834716,
+        0.315435,
+        0.424617,
+        0.432624,
+        0.216643,
+        0.183926,
+        0.300868
+      ]
+    },
+    {
+      "user_id": "U0016",
+      "interests": [
+        0.494458,
+        0.184446,
+        0.290917,
+        0.268756,
+        0.575709,
+        0.23703,
+        0.834376,
+        0.307015
+      ]
+    },
+    {
+      "user_id": "U0017",
+      "interests": [
+        0.305096,
+        0.919739,
+        0.342614,
+        0.167706,
+        0.499749,
+        0.44261,
+        0.489149,
+        0.553262
+      ]
+    },
+    {
+      "user_id": "U0018",
+      "interests": [
+        0.290364,
+        0.719085,
+        0.282641,
+        0.494858,
+        0.941464,
+        0.424425,
+        0.309253,
+        0.298053
+      ]
+    },
+    {
+      "user_id": "U0019",
+      "interests": [
+        0.204179,
+        0.253848,
+        0.489048,
+        0.352713,
+        0.85057,
+        0.411791,
+        0.690544,
+        0.354462
+      ]
+    },
+    {
+      "user_id": "U0020",
+      "interests": [
+        0.178039,
+        0.868904,
+        0.358262,
+        0.386324,
+        0.232321,
+        0.19196,
+        0.461601,
+        0.643876
+      ]
+    },
+    {
+      "user_id": "U0021",
+      "interests": [
+        0.332974,
+        0.477147,
+        0.221491,
+        0.813235,
+        0.23354,
+        0.670373,
+        0.385092,
+        0.254999
+      ]
+    },
+    {
+      "user_id": "U0022",
+      "interests": [
+        0.823905,
+        0.498634,
+        0.175641,
+        0.224604,
+        0.551549,
+        0.476641,
+        0.458302,
+        0.457745
+      ]
+    },
+    {
+      "user_id": "U0023",
+      "interests": [
+        0.364087,
+        0.495532,
+        0.378892,
+        0.152738,
+        0.435986,
+        0.543086,
+        0.776858,
+        0.478626
+      ]
+    },
+    {
+      "user_id": "U0024",
+      "interests": [
+        0.919221,
+        0.36169,
+        0.401164,
+        0.221259,
+        0.371983,
+        0.53846,
+        0.320986,
+        0.466868
+      ]
+    },
+    {
+      "user_id": "U0025",
+      "interests": [
+        0.151241,
+        0.419892,
+        0.696621,
+        0.765049,
+        0.409431,
+        0.343088,
+        0.29969,
+        0.153384
+      ]
+    },
+    {
+      "user_id": "U0026",
+      "interests": [
+        0.442108,
+        0.353878,
+        0.201833,
+        0.194606,
+        0.562015,
+        0.464644,
+        0.428643,
+        0.929785
+      ]
+    },
+    {
+      "user_id": "U0027",
+      "interests": [
+        0.696283,
+        0.912154,
+        0.292232,
+        0.367232,
+        0.204094,
+        0.475458,
+        0.452612,
+        0.491672
+      ]
+    },
+    {
+      "user_id": "U0028",
+      "interests": [
+        0.924433,
+        0.475786,
+        0.430782,
+        0.452422,
+        0.433762,
+        0.243382,
+        0.691719,
+        0.187833
+      ]
+    },
+    {
+      "user_id": "U0029",
+      "interests": [
+        0.311106,
+        0.943378,
+        0.428371,
+        0.229658,
+        0.158283,
+        0.217595,
+        0.575825,
+        0.452524
+      ]
+    },
+    {
+      "user_id": "U0030",
+      "interests": [
+        0.493402,
+        0.337676,
+        0.606913,
+        0.19037,
+        0.48964,
+        0.771681,
+        0.486887,
+        0.242913
+      ]
+    },
+    {
+      "user_id": "U0031",
+      "interests": [
+        0.362173,
+        0.328998,
+        0.663886,
+        0.351806,
+        0.239153,
+        0.398075,
+        0.85769,
+        0.473951
+      ]
+    },
+    {
+      "user_id": "U0032",
+      "interests": [
+        0.277478,
+        0.174491,
+        0.382483,
+        0.26557,
+        0.601679,
+        0.446805,
+        0.811857,
+        0.255113
+      ]
+    },
+    {
+      "user_id": "U0033",
+      "interests": [
+        0.194551,
+        0.297156,
+        0.577383,
+        0.750081,
+        0.465982,
+        0.36543,
+        0.255332,
+        0.341778
+      ]
+    },
+    {
+      "user_id": "U0034",
+      "interests": [
+        0.379147,
+        0.312746,
+        0.304756,
+        0.224795,
+        0.766959,
+        0.62309,
+        0.428609,
+        0.209392
+      ]
+    },
+    {
+      "user_id": "U0035",
+      "interests": [
+        0.436448,
+        0.412898,
+        0.534566,
+        0.228624,
+        0.219695,
+        0.919948,
+        0.235695,
+        0.316298
+      ]
+    },
+    {
+      "user_id": "U0036",
+      "interests": [
+        0.218052,
+        0.393724,
+        0.323032,
+        0.771317,
+        0.37962,
+        0.605029,
+        0.412838,
+        0.419516
+      ]
+    },
+    {
+      "user_id": "U0037",
+      "interests": [
+        0.331285,
+        0.86909,
+        0.237219,
+        0.446918,
+        0.309762,
+        0.430496,
+        0.383652,
+        0.710008
+      ]
+    },
+    {
+      "user_id": "U0038",
+      "interests": [
+        0.401746,
+        0.326672,
+        0.440699,
+        0.341755,
+        0.647532,
+        0.410279,
+        0.316136,
+        0.799448
+      ]
+    },
+    {
+      "user_id": "U0039",
+      "interests": [
+        0.369362,
+        0.246109,
+        0.177119,
+        0.250005,
+        0.65879,
+        0.261898,
+        0.796252,
+        0.198431
+      ]
+    },
+    {
+      "user_id": "U0040",
+      "interests": [
+        0.673119,
+        0.339914,
+        0.295521,
+        0.222392,
+        0.29705,
+        0.921346,
+        0.354428,
+        0.393433
+      ]
+    },
+    {
+      "user_id": "U0041",
+      "interests": [
+        0.563884,
+        0.413716,
+        0.794108,
+        0.483701,
+        0.296657,
+        0.41163,
+        0.341146,
+        0.361138
+      ]
+    },
+    {
+      "user_id": "U0042",
+      "interests": [
+        0.632878,
+        0.3877,
+        0.291511,
+        0.207766,
+        0.828804,
+        0.19467,
+        0.36779,
+        0.159438
+      ]
+    },
+    {
+      "user_id": "U0043",
+      "interests": [
+        0.900402,
+        0.311594,
+        0.1676,
+        0.282686,
+        0.224081,
+        0.686385,
+        0.41643,
+        0.282694
+      ]
+    },
+    {
+      "user_id": "U0044",
+      "interests": [
+        0.559872,
+        0.338797,
+        0.939922,
+        0.272486,
+        0.37755,
+        0.423432,
+        0.378114,
+        0.413982
+      ]
+    },
+    {
+      "user_id": "U0045",
+      "interests": [
+        0.899585,
+        0.384311,
+        0.542907,
+        0.226288,
+        0.394813,
+        0.418414,
+        0.208726,
+        0.362537
+      ]
+    },
+    {
+      "user_id": "U0046",
+      "interests": [
+        0.187835,
+        0.158987,
+        0.259185,
+        0.387072,
+        0.48536,
+        0.288829,
+        0.888123,
+        0.645448
+      ]
+    },
+    {
+      "user_id": "U0047",
+      "interests": [
+        0.851192,
+        0.360144,
+        0.192369,
+        0.494346,
+        0.423922,
+        0.271521,
+        0.588246,
+        0.2797
+      ]
+    },
+    {
+      "user_id": "U0048",
+      "interests": [
+        0.186939,
+        0.486276,
+        0.372455,
+        0.440048,
+        0.397558,
+        0.68164,
+        0.804016,
+        0.487916
+      ]
+    },
+    {
+      "user_id": "U0049",
+      "interests": [
+        0.302451,
+        0.405859,
+        0.243938,
+        0.642066,
+        0.842942,
+        0.180332,
+        0.458571,
+        0.235352
+      ]
+    },
+    {
+      "user_id": "U0050",
+      "interests": [
+        0.709613,
+        0.213644,
+        0.75203,
+        0.429241,
+        0.269119,
+        0.458112,
+        0.395414,
+        0.246694
+      ]
+    },
+    {
+      "user_id": "U0051",
+      "interests": [
+        0.888357,
+        0.415358,
+        0.391713,
+        0.376066,
+        0.321787,
+        0.427527,
+        0.581241,
+        0.227559
+      ]
+    },
+    {
+      "user_id": "U0052",
+      "interests": [
+        0.335823,
+        0.298926,
+        0.411077,
+        0.543911,
+        0.395999,
+        0.788517,
+        0.237991,
+        0.19223
+      ]
+    },
+    {
+      "user_id": "U0053",
+      "interests": [
+        0.214802,
+        0.225735,
+        0.31947,
+        0.403605,
+        0.788824,
+        0.333623,
+        0.565497,
+        0.185184
+      ]
+    },
+    {
+      "user_id": "U0054",
+      "interests": [
+        0.634813,
+        0.924544,
+        0.491003,
+        0.343676,
+        0.394096,
+        0.194198,
+        0.453961,
+        0.321808
+      ]
+    },
+    {
+      "user_id": "U0055",
+      "interests": [
+        0.214527,
+        0.167982,
+        0.54984,
+        0.317205,
+        0.760722,
+        0.290248,
+        0.175929,
+        0.370306
+      ]
+    },
+    {
+      "user_id": "U0056",
+      "interests": [
+        0.497871,
+        0.191458,
+        0.692033,
+        0.362211,
+        0.838544,
+        0.22899,
+        0.3329,
+        0.30768
+      ]
+    },
+    {
+      "user_id": "U0057",
+      "interests": [
+        0.36736,
+        0.363371,
+        0.535013,
+        0.481657,
+        0.222726,
+        0.223859,
+        0.38115,
+        0.784763
+      ]
+    },
+    {
+      "user_id": "U0058",
+      "interests": [
+        0.907566,
+        0.251941,
+        0.231017,
+        0.397435,
+        0.645012,
+        0.308911,
+        0.390585,
+        0.473369
+      ]
+    },
+    {
+      "user_id": "U0059",
+      "interests": [
+        0.298799,
+        0.340597,
+        0.376672,
+        0.467944,
+        0.439321,
+        0.899792,
+        0.208073,
+        0.633841
+      ]
+    },
+    {
+      "user_id": "U0060",
+      "interests": [
+        0.570074,
+        0.394907,
+        0.814464,
+        0.325165,
+        0.322828,
+        0.178155,
+        0.163951,
+        0.30121
+      ]
+    },
+    {
+      "user_id": "U0061",
+      "interests": [
+        0.8441,
+        0.35132,
+        0.482775,
+        0.49985,
+        0.385299,
+        0.244329,
+        0.164081,
+        0.650302
+      ]
+    },
+    {
+      "user_id": "U0062",
+      "interests": [
+        0.354865,
+        0.658735,
+        0.322104,
+        0.181935,
+        0.271786,
+        0.266658,
+        0.384547,
+        0.815961
+      ]
+    },
+    {
+      "user_id": "U0063",
+      "interests": [
+        0.434748,
+        0.342534,
+        0.947624,
+        0.260081,
+        0.263146,
+        0.489565,
+        0.291461,
+        0.651532
+      ]
+    },
+    {
+      "user_id": "U0064",
+      "interests": [
+        0.215654,
+        0.276623,
+        0.65965,
+        0.368893,
+        0.837623,
+        0.221245,
+        0.342227,
+        0.474685
+      ]
+    },
+    {
+      "user_id": "U0065",
+      "interests": [
+        0.84229,
+        0.233754,
+        0.205432,
+        0.342794,
+        0.343288,
+        0.182623,
+        0.49729,
+        0.543493
+      ]
+    },
+    {
+      "user_id": "U0066",
+      "interests": [
+        0.400811,
+        0.328105,
+        0.245699,
+        0.621648,
+        0.493086,
+        0.235306,
+        0.934374,
+        0.284255
+      ]
+    },
+    {
+      "user_id": "U0067",
+      "interests": [
+        0.246687,
+        0.426502,
+        0.29523,
+        0.476987,
+        0.327708,
+        0.437192,
+        0.71978,
+        0.867388
+      ]
+    },
+    {
+      "user_id": "U0068",
+      "interests": [
+        0.566712,
+        0.270793,
+        0.343171,
+        0.340201,
+        0.86436,
+        0.262622,
+        0.216028,
+        0.394124
+      ]
+    },
+    {
+      "user_id": "U0069",
+      "interests": [
+        0.620458,
+        0.39683,
+        0.433993,
+        0.285128,
+        0.382291,
+        0.437262,
+        0.757404,
+        0.323365
+      ]
+    },
+    {
+      "user_id": "U0070",
+      "interests": [
+        0.455967,
+        0.304107,
+        0.334083,
+        0.309925,
+        0.402855,
+        0.843898,
+        0.379173,
+        0.713841
+      ]
+    },
+    {
+      "user_id": "U0071",
+      "interests": [
+        0.377443,
+        0.448118,
+        0.924477,
+        0.45077,
+        0.283003,
+        0.260831,
+        0.52718,
+        0.415791
+      ]
+    },
+    {
+      "user_id": "U0072",
+      "interests": [
+        0.8888,
+        0.499099,
+        0.411368,
+        0.30189,
+        0.184455,
+        0.700685,
+        0.455403,
+        0.305287
+      ]
+    },
+    {
+      "user_id": "U0073",
+      "interests": [
+        0.924168,
+        0.281194,
+        0.200949,
+        0.335908,
+        0.348075,
+        0.427382,
+        0.643942,
+        0.177639
+      ]
+    },
+    {
+      "user_id": "U0074",
+      "interests": [
+        0.200091,
+        0.781595,
+        0.238892,
+        0.239364,
+        0.153289,
+        0.431622,
+        0.465423,
+        0.608346
+      ]
+    },
+    {
+      "user_id": "U0075",
+      "interests": [
+        0.373629,
+        0.298508,
+        0.864385,
+        0.445856,
+        0.219726,
+        0.634962,
+        0.319123,
+        0.233022
+      ]
+    },
+    {
+      "user_id": "U0076",
+      "interests": [
+        0.492281,
+        0.38038,
+        0.700831,
+        0.348075,
+        0.39003,
+        0.410634,
+        0.167165,
+        0.849345
+      ]
+    },
+    {
+      "user_id": "U0077",
+      "interests": [
+        0.362473,
+        0.273312,
+        0.87565,
+        0.367312,
+        0.387218,
+        0.402325,
+        0.700681,
+        0.443418
+      ]
+    },
+    {
+      "user_id": "U0078",
+      "interests": [
+        0.304288,
+        0.352851,
+        0.714298,
+        0.181547,
+        0.253289,
+        0.857882,
+        0.211474,
+        0.196256
+      ]
+    },
+    {
+      "user_id": "U0079",
+      "interests": [
+        0.440665,
+        0.23994,
+        0.438641,
+        0.318647,
+        0.942579,
+        0.411296,
+        0.26855,
+        0.548151
+      ]
+    },
+    {
+      "user_id": "U0080",
+      "interests": [
+        0.403476,
+        0.49298,
+        0.488544,
+        0.431606,
+        0.278021,
+        0.426739,
+        0.654566,
+        0.840957
+      ]
+    },
+    {
+      "user_id": "U0081",
+      "interests": [
+        0.437846,
+        0.479102,
+        0.187921,
+        0.231838,
+        0.532643,
+        0.794273,
+        0.346493,
+        0.47034
+      ]
+    },
+    {
+      "user_id": "U0082",
+      "interests": [
+        0.255767,
+        0.292904,
+        0.198922,
+        0.481192,
+        0.256528,
+        0.322419,
+        0.777133,
+        0.610729
+      ]
+    },
+    {
+      "user_id": "U0083",
+      "interests": [
+        0.481091,
+        0.296694,
+        0.409794,
+        0.204083,
+        0.29521,
+        0.940304,
+        0.526543,
+        0.292841
+      ]
+    },
+    {
+      "user_id": "U0084",
+      "interests": [
+        0.482694,
+        0.449408,
+        0.787962,
+        0.389988,
+        0.544432,
+        0.492245,
+        0.275536,
+        0.289349
+      ]
+    },
+    {
+      "user_id": "U0085",
+      "interests": [
+        0.381969,
+        0.374597,
+        0.673031,
+        0.157475,
+        0.425378,
+        0.235249,
+        0.763722,
+        0.347602
+      ]
+    },
+    {
+      "user_id": "U0086",
+      "interests": [
+        0.454393,
+        0.800131,
+        0.554899,
+        0.465186,
+        0.150992,
+        0.450442,
+        0.200641,
+        0.195497
+      ]
+    },
+    {
+      "user_id": "U0087",
+      "interests": [
+        0.615249,
+        0.426495,
+        0.233276,
+        0.26332,
+        0.210986,
+        0.899133,
+        0.409601,
+        0.33413
+      ]
+    },
+    {
+      "user_id": "U0088",
+      "interests": [
+        0.188169,
+        0.326344,
+        0.480895,
+        0.165178,
+        0.532165,
+        0.453443,
+        0.942805,
+        0.310315
+      ]
+    },
+    {
+      "user_id": "U0089",
+      "interests": [
+        0.390134,
+        0.321594,
+        0.629671,
+        0.175722,
+        0.876615,
+        0.362904,
+        0.172989,
+        0.246256
+      ]
+    },
+    {
+      "user_id": "U0090",
+      "interests": [
+        0.335695,
+        0.3088,
+        0.894168,
+        0.184712,
+        0.395623,
+        0.448477,
+        0.377821,
+        0.563005
+      ]
+    },
+    {
+      "user_id": "U0091",
+      "interests": [
+        0.268626,
+        0.533427,
+        0.295596,
+        0.18328,
+        0.934597,
+        0.382788,
+        0.281005,
+        0.203424
+      ]
+    },
+    {
+      "user_id": "U0092",
+      "interests": [
+        0.653068,
+        0.408579,
+        0.434119,
+        0.34473,
+        0.355263,
+        0.346555,
+        0.82072,
+        0.192781
+      ]
+    },
+    {
+      "user_id": "U0093",
+      "interests": [
+        0.402371,
+        0.48894,
+        0.360144,
+        0.273076,
+        0.352271,
+        0.224459,
+        0.771644,
+        0.689075
+      ]
+    },
+    {
+      "user_id": "U0094",
+      "interests": [
+        0.350935,
+        0.432527,
+        0.935817,
+        0.491091,
+        0.436449,
+        0.364751,
+        0.685892,
+        0.159189
+      ]
+    },
+    {
+      "user_id": "U0095",
+      "interests": [
+        0.395945,
+        0.526131,
+        0.876634,
+        0.152137,
+        0.454452,
+        0.348212,
+        0.290275,
+        0.199656
+      ]
+    },
+    {
+      "user_id": "U0096",
+      "interests": [
+        0.296941,
+        0.643568,
+        0.279519,
+        0.402559,
+        0.421892,
+        0.348658,
+        0.781482,
+        0.168413
+      ]
+    },
+    {
+      "user_id": "U0097",
+      "interests": [
+        0.381679,
+        0.617327,
+        0.304715,
+        0.245608,
+        0.41423,
+        0.885697,
+        0.30047,
+        0.249136
+      ]
+    },
+    {
+      "user_id": "U0098",
+      "interests": [
+        0.669403,
+        0.359764,
+        0.15269,
+        0.255497,
+        0.223932,
+        0.751546,
+        0.239432,
+        0.264843
+      ]
+    },
+    {
+      "user_id": "U0099",
+      "interests": [
+        0.396285,
+        0.934232,
+        0.441674,
+        0.43217,
+        0.692422,
+        0.451618,
+        0.164806,
+        0.15656
+      ]
+    },
+    {
+      "user_id": "U0100",
+      "interests": [
+        0.398325,
+        0.296193,
+        0.190311,
+        0.1573,
+        0.933954,
+        0.537626,
+        0.366344,
+        0.441209
+      ]
+    },
+    {
+      "user_id": "U0101",
+      "interests": [
+        0.356105,
+        0.62199,
+        0.288518,
+        0.258596,
+        0.26883,
+        0.266574,
+        0.772805,
+        0.328669
+      ]
+    },
+    {
+      "user_id": "U0102",
+      "interests": [
+        0.404583,
+        0.436632,
+        0.555429,
+        0.232694,
+        0.201255,
+        0.219045,
+        0.36084,
+        0.881102
+      ]
+    },
+    {
+      "user_id": "U0103",
+      "interests": [
+        0.414056,
+        0.415957,
+        0.307117,
+        0.550191,
+        0.347572,
+        0.372354,
+        0.875443,
+        0.452486
+      ]
+    },
+    {
+      "user_id": "U0104",
+      "interests": [
+        0.765346,
+        0.246136,
+        0.16966,
+        0.327568,
+        0.69285,
+        0.30817,
+        0.169912,
+        0.441094
+      ]
+    },
+    {
+      "user_id": "U0105",
+      "interests": [
+        0.327474,
+        0.311949,
+        0.344011,
+        0.427136,
+        0.615126,
+        0.307407,
+        0.814305,
+        0.378143
+      ]
+    },
+    {
+      "user_id": "U0106",
+      "interests": [
+        0.62455,
+        0.837884,
+        0.270203,
+        0.40001,
+        0.326592,
+        0.210396,
+        0.23671,
+        0.303215
+      ]
+    },
+    {
+      "user_id": "U0107",
+      "interests": [
+        0.249013,
+        0.885676,
+        0.268429,
+        0.35926,
+        0.576829,
+        0.376557,
+        0.173069,
+        0.183077
+      ]
+    },
+    {
+      "user_id": "U0108",
+      "interests": [
+        0.46722,
+        0.455648,
+        0.266677,
+        0.353959,
+        0.639008,
+        0.272437,
+        0.828392,
+        0.394468
+      ]
+    },
+    {
+      "user_id": "U0109",
+      "interests": [
+        0.281838,
+        0.427082,
+        0.604681,
+        0.384541,
+        0.440136,
+        0.408571,
+        0.389895,
+        0.879205
+      ]
+    },
+    {
+      "user_id": "U0110",
+      "interests": [
+        0.213092,
+        0.224967,
+        0.770228,
+        0.320195,
+        0.674175,
+        0.198148,
+        0.177008,
+        0.44555
+      ]
+    },
+    {
+      "user_id": "U0111",
+      "interests": [
+        0.163212,
+        0.267868,
+        0.418208,
+        0.195867,
+        0.281852,
+        0.206787,
+        0.911809,
+        0.553108
+      ]
+    },
+    {
+      "user_id": "U0112",
+      "interests": [
+        0.386727,
+        0.233136,
+        0.613803,
+        0.249725,
+        0.911725,
+        0.307125,
+        0.336904,
+        0.258314
+      ]
+    },
+    {
+      "user_id": "U0113",
+      "interests": [
+        0.481496,
+        0.494554,
+        0.54768,
+        0.24862,
+        0.283655,
+        0.334611,
+        0.910252,
+        0.435912
+      ]
+    },
+    {
+      "user_id": "U0114",
+      "interests": [
+        0.455941,
+        0.931061,
+        0.185906,
+        0.446062,
+        0.447908,
+        0.54947,
+        0.417091,
+        0.245477
+      ]
+    },
+    {
+      "user_id": "U0115",
+      "interests": [
+        0.227713,
+        0.307895,
+        0.272355,
+        0.159335,
+        0.824983,
+        0.325702,
+        0.232522,
+        0.525638
+      ]
+    },
+    {
+      "user_id": "U0116",
+      "interests": [
+        0.377486,
+        0.426983,
+        0.19816,
+        0.250408,
+        0.440417,
+        0.393625,
+        0.52105,
+        0.83972
+      ]
+    },
+    {
+      "user_id": "U0117",
+      "interests": [
+        0.833965,
+        0.342081,
+        0.67878,
+        0.33472,
+        0.188915,
+        0.250836,
+        0.255403,
+        0.166712
+      ]
+    },
+    {
+      "user_id": "U0118",
+      "interests": [
+        0.603314,
+        0.358859,
+        0.155752,
+        0.330382,
+        0.798113,
+        0.200252,
+        0.300234,
+        0.365183
+      ]
+    },
+    {
+      "user_id": "U0119",
+      "interests": [
+        0.716208,
+        0.173688,
+        0.334121,
+        0.327565,
+        0.495916,
+        0.877134,
+        0.286659,
+        0.314547
+      ]
+    },
+    {
+      "user_id": "U0120",
+      "interests": [
+        0.682702,
+        0.270681,
+        0.859203,
+        0.36989,
+        0.420025,
+        0.407315,
+        0.266382,
+        0.165517
+      ]
+    },
+    {
+      "user_id": "U0121",
+      "interests": [
+        0.312618,
+        0.758761,
+        0.371108,
+        0.434024,
+        0.172085,
+        0.421667,
+        0.559894,
+        0.252705
+      ]
+    },
+    {
+      "user_id": "U0122",
+      "interests": [
+        0.92316,
+        0.496193,
+        0.340061,
+        0.23866,
+        0.413652,
+        0.216886,
+        0.274941,
+        0.586385
+      ]
+    },
+    {
+      "user_id": "U0123",
+      "interests": [
+        0.853855,
+        0.410158,
+        0.463123,
+        0.285326,
+        0.68023,
+        0.323671,
+        0.324133,
+        0.473509
+      ]
+    },
+    {
+      "user_id": "U0124",
+      "interests": [
+        0.657953,
+        0.437819,
+        0.340916,
+        0.262424,
+        0.178024,
+        0.381322,
+        0.835223,
+        0.360918
+      ]
+    },
+    {
+      "user_id": "U0125",
+      "interests": [
+        0.680219,
+        0.273396,
+        0.822662,
+        0.246094,
+        0.49301,
+        0.481767,
+        0.176264,
+        0.373129
+      ]
+    },
+    {
+      "user_id": "U0126",
+      "interests": [
+        0.199973,
+        0.362651,
+        0.423459,
+        0.16218,
+        0.173532,
+        0.863449,
+        0.278215,
+        0.641019
+      ]
+    },
+    {
+      "user_id": "U0127",
+      "interests": [
+        0.280205,
+        0.41708,
+        0.350873,
+        0.335311,
+        0.289312,
+        0.897135,
+        0.237364,
+        0.619809
+      ]
+    },
+    {
+      "user_id": "U0128",
+      "interests": [
+        0.241622,
+        0.241101,
+        0.920565,
+        0.498728,
+        0.249952,
+        0.610409,
+        0.32192,
+        0.192923
+      ]
+    },
+    {
+      "user_id": "U0129",
+      "interests": [
+        0.180727,
+        0.388675,
+        0.662362,
+        0.261856,
+        0.271599,
+        0.172729,
+        0.33976,
+        0.920272
+      ]
+    },
+    {
+      "user_id": "U0130",
+      "interests": [
+        0.427794,
+        0.328065,
+        0.192477,
+        0.220343,
+        0.680732,
+        0.426631,
+        0.159199,
+        0.823782
+      ]
+    },
+    {
+      "user_id": "U0131",
+      "interests": [
+        0.180175,
+        0.258252,
+        0.499858,
+        0.401604,
+        0.944476,
+        0.648468,
+        0.438169,
+        0.175813
+      ]
+    },
+    {
+      "user_id": "U0132",
+      "interests": [
+        0.27058,
+        0.457286,
+        0.423092,
+        0.373928,
+        0.761083,
+        0.488193,
+        0.544832,
+        0.468749
+      ]
+    },
+    {
+      "user_id": "U0133",
+      "interests": [
+        0.545034,
+        0.860168,
+        0.271108,
+        0.479316,
+        0.463224,
+        0.446077,
+        0.237712,
+        0.37227
+      ]
+    },
+    {
+      "user_id": "U0134",
+      "interests": [
+        0.325901,
+        0.209023,
+        0.862724,
+        0.203968,
+        0.380557,
+        0.685047,
+        0.361799,
+        0.444886
+      ]
+    },
+    {
+      "user_id": "U0135",
+      "interests": [
+        0.807934,
+        0.71133,
+        0.377895,
+        0.418436,
+        0.295805,
+        0.373647,
+        0.324313,
+        0.369507
+      ]
+    },
+    {
+      "user_id": "U0136",
+      "interests": [
+        0.389747,
+        0.254102,
+        0.175541,
+        0.17097,
+        0.812516,
+        0.319488,
+        0.663673,
+        0.362331
+      ]
+    },
+    {
+      "user_id": "U0137",
+      "interests": [
+        0.491381,
+        0.195768,
+        0.279689,
+        0.346578,
+        0.261691,
+        0.313265,
+        0.769362,
+        0.578042
+      ]
+    },
+    {
+      "user_id": "U0138",
+      "interests": [
+        0.236895,
+        0.452858,
+        0.852945,
+        0.264603,
+        0.35219,
+        0.619752,
+        0.417092,
+        0.324393
+      ]
+    },
+    {
+      "user_id": "U0139",
+      "interests": [
+        0.614117,
+        0.326906,
+        0.880852,
+        0.225301,
+        0.273513,
+        0.167689,
+        0.323213,
+        0.458819
+      ]
+    },
+    {
+      "user_id": "U0140",
+      "interests": [
+        0.300825,
+        0.45886,
+        0.404628,
+        0.41735,
+        0.860645,
+        0.290204,
+        0.349599,
+        0.534706
+      ]
+    },
+    {
+      "user_id": "U0141",
+      "interests": [
+        0.247902,
+        0.496182,
+        0.38814,
+        0.191584,
+        0.93779,
+        0.287866,
+        0.670993,
+        0.26868
+      ]
+    },
+    {
+      "user_id": "U0142",
+      "interests": [
+        0.325027,
+        0.815593,
+        0.197963,
+        0.266564,
+        0.642614,
+        0.309946,
+        0.362191,
+        0.330427
+      ]
+    },
+    {
+      "user_id": "U0143",
+      "interests": [
+        0.408762,
+        0.823672,
+        0.267731,
+        0.439901,
+        0.336319,
+        0.398059,
+        0.254927,
+        0.654761
+      ]
+    },
+    {
+      "user_id": "U0144",
+      "interests": [
+        0.428864,
+        0.403863,
+        0.390815,
+        0.159327,
+        0.66428,
+        0.488475,
+        0.424016,
+        0.865527
+      ]
+    },
+    {
+      "user_id": "U0145",
+      "interests": [
+        0.582738,
+        0.366908,
+        0.444408,
+        0.201721,
+        0.388254,
+        0.753787,
+        0.481872,
+        0.188463
+      ]
+    },
+    {
+      "user_id": "U0146",
+      "interests": [
+        0.293632,
+        0.81501,
+        0.472182,
+        0.455486,
+        0.407543,
+        0.171798,
+        0.652445,
+        0.22257
+      ]
+    },
+    {
+      "user_id": "U0147",
+      "interests": [
+        0.210614,
+        0.469243,
+        0.558453,
+        0.274,
+        0.872015,
+        0.402324,
+        0.375158,
+        0.39266
+      ]
+    },
+    {
+      "user_id": "U0148",
+      "interests": [
+        0.228703,
+        0.93674,
+        0.254165,
+        0.251151,
+        0.222547,
+        0.679081,
+        0.260964,
+        0.272081
+      ]
+    },
+    {
+      "user_id": "U0149",
+      "interests": [
+        0.589273,
+        0.282893,
+        0.892828,
+        0.436432,
+        0.484113,
+        0.431616,
+        0.251658,
+        0.250671
+      ]
+    },
+    {
+      "user_id": "U0150",
+      "interests": [
+        0.317678,
+        0.653967,
+        0.338502,
+        0.476558,
+        0.798492,
+        0.198046,
+        0.365487,
+        0.355391
+      ]
+    },
+    {
+      "user_id": "U0151",
+      "interests": [
+        0.168372,
+        0.294655,
+        0.401075,
+        0.185191,
+        0.831381,
+        0.707006,
+        0.342623,
+        0.475185
+      ]
+    },
+    {
+      "user_id": "U0152",
+      "interests": [
+        0.21981,
+        0.48737,
+        0.262409,
+        0.707334,
+        0.467778,
+        0.181311,
+        0.350947,
+        0.894624
+      ]
+    },
+    {
+      "user_id": "U0153",
+      "interests": [
+        0.458786,
+        0.695349,
+        0.471872,
+        0.49901,
+        0.288948,
+        0.323384,
+        0.477813,
+        0.935208
+      ]
+    },
+    {
+      "user_id": "U0154",
+      "interests": [
+        0.843604,
+        0.494048,
+        0.249597,
+        0.496185,
+        0.340155,
+        0.558562,
+        0.478496,
+        0.447871
+      ]
+    },
+    {
+      "user_id": "U0155",
+      "interests": [
+        0.921229,
+        0.240043,
+        0.699409,
+        0.407816,
+        0.426769,
+        0.348723,
+        0.415049,
+        0.211423
+      ]
+    },
+    {
+      "user_id": "U0156",
+      "interests": [
+        0.180358,
+        0.38424,
+        0.214673,
+        0.199214,
+        0.710807,
+        0.236816,
+        0.900751,
+        0.232432
+      ]
+    },
+    {
+      "user_id": "U0157",
+      "interests": [
+        0.154003,
+        0.378789,
+        0.929024,
+        0.171744,
+        0.191379,
+        0.257382,
+        0.660711,
+        0.325882
+      ]
+    },
+    {
+      "user_id": "U0158",
+      "interests": [
+        0.629847,
+        0.253263,
+        0.833169,
+        0.226695,
+        0.196749,
+        0.203615,
+        0.411707,
+        0.362009
+      ]
+    },
+    {
+      "user_id": "U0159",
+      "interests": [
+        0.382433,
+        0.226444,
+        0.236613,
+        0.414159,
+        0.765621,
+        0.632834,
+        0.306362,
+        0.396318
+      ]
+    },
+    {
+      "user_id": "U0160",
+      "interests": [
+        0.768188,
+        0.350446,
+        0.202448,
+        0.264841,
+        0.33212,
+        0.622075,
+        0.221891,
+        0.354102
+      ]
+    },
+    {
+      "user_id": "U0161",
+      "interests": [
+        0.329637,
+        0.309879,
+        0.635662,
+        0.311832,
+        0.43242,
+        0.403148,
+        0.899161,
+        0.435759
+      ]
+    },
+    {
+      "user_id": "U0162",
+      "interests": [
+        0.903166,
+        0.497943,
+        0.477104,
+        0.174157,
+        0.715667,
+        0.161107,
+        0.293103,
+        0.41914
+      ]
+    },
+    {
+      "user_id": "U0163",
+      "interests": [
+        0.4975,
+        0.283868,
+        0.589554,
+        0.467369,
+        0.281476,
+        0.880707,
+        0.381627,
+        0.338755
+      ]
+    },
+    {
+      "user_id": "U0164",
+      "interests": [
+        0.335095,
+        0.856387,
+        0.227942,
+        0.151216,
+        0.157957,
+        0.684672,
+        0.385725,
+        0.340556
+      ]
+    },
+    {
+      "user_id": "U0165",
+      "interests": [
+        0.246477,
+        0.753129,
+        0.403758,
+        0.561216,
+        0.433317,
+        0.296734,
+        0.418119,
+        0.459315
+      ]
+    },
+    {
+      "user_id": "U0166",
+      "interests": [
+        0.761289,
+        0.620779,
+        0.167037,
+        0.409189,
+        0.290793,
+        0.232019,
+        0.226044,
+        0.452306
+      ]
+    },
+    {
+      "user_id": "U0167",
+      "interests": [
+        0.406031,
+        0.261616,
+        0.794209,
+        0.385386,
+        0.262233,
+        0.255618,
+        0.5801,
+        0.381074
+      ]
+    },
+    {
+      "user_id": "U0168",
+      "interests": [
+        0.907161,
+        0.469052,
+        0.369098,
+        0.29952,
+        0.323467,
+        0.490302,
+        0.479555,
+        0.583747
+      ]
+    },
+    {
+      "user_id": "U0169",
+      "interests": [
+        0.713557,
+        0.414046,
+        0.315732,
+        0.862477,
+        0.255258,
+        0.397652,
+        0.432022,
+        0.470159
+      ]
+    },
+    {
+      "user_id": "U0170",
+      "interests": [
+        0.654734,
+        0.221168,
+        0.376347,
+        0.472779,
+        0.803692,
+        0.182362,
+        0.403605,
+        0.216669
+      ]
+    },
+    {
+      "user_id": "U0171",
+      "interests": [
+        0.215857,
+        0.416594,
+        0.403507,
+        0.345598,
+        0.317788,
+        0.753067,
+        0.266538,
+        0.707432
+      ]
+    },
+    {
+      "user_id": "U0172",
+      "interests": [
+        0.62673,
+        0.317622,
+        0.234908,
+        0.361541,
+        0.22158,
+        0.470294,
+        0.343228,
+        0.826132
+      ]
+    },
+    {
+      "user_id": "U0173",
+      "interests": [
+        0.329486,
+        0.632505,
+        0.832786,
+        0.493461,
+        0.314322,
+        0.443906,
+        0.470016,
+        0.279747
+      ]
+    },
+    {
+      "user_id": "U0174",
+      "interests": [
+        0.650922,
+        0.84986,
+        0.3527,
+        0.296152,
+        0.203344,
+        0.265453,
+        0.282944,
+        0.441677
+      ]
+    },
+    {
+      "user_id": "U0175",
+      "interests": [
+        0.437557,
+        0.70338,
+        0.374593,
+        0.321708,
+        0.208882,
+        0.847663,
+        0.209243,
+        0.40211
+      ]
+    },
+    {
+      "user_id": "U0176",
+      "interests": [
+        0.170556,
+        0.161838,
+        0.446344,
+        0.480816,
+        0.796287,
+        0.661434,
+        0.294337,
+        0.444891
+      ]
+    },
+    {
+      "user_id": "U0177",
+      "interests": [
+        0.75237,
+        0.366242,
+        0.383364,
+        0.365782,
+        0.625884,
+        0.320749,
+        0.152314,
+        0.343075
+      ]
+    },
+    {
+      "user_id": "U0178",
+      "interests": [
+        0.156,
+        0.434605,
+        0.788386,
+        0.432159,
+        0.468421,
+        0.187456,
+        0.18371,
+        0.625291
+      ]
+    },
+    {
+      "user_id": "U0179",
+      "interests": [
+        0.288914,
+        0.691644,
+        0.29211,
+        0.347751,
+        0.496582,
+        0.22905,
+        0.880747,
+        0.446753
+      ]
+    },
+    {
+      "user_id": "U0180",
+      "interests": [
+        0.691592,
+        0.343446,
+        0.16964,
+        0.153308,
+        0.209984,
+        0.32495,
+        0.863171,
+        0.424532
+      ]
+    },
+    {
+      "user_id": "U0181",
+      "interests": [
+        0.929862,
+        0.223996,
+        0.453841,
+        0.460644,
+        0.316425,
+        0.632702,
+        0.176022,
+        0.473955
+      ]
+    },
+    {
+      "user_id": "U0182",
+      "interests": [
+        0.798094,
+        0.486514,
+        0.355463,
+        0.413289,
+        0.399449,
+        0.289404,
+        0.176928,
+        0.68693
+      ]
+    },
+    {
+      "user_id": "U0183",
+      "interests": [
+        0.266105,
+        0.414463,
+        0.837418,
+        0.495967,
+        0.403457,
+        0.325277,
+        0.491013,
+        0.687735
+      ]
+    },
+    {
+      "user_id": "U0184",
+      "interests": [
+        0.4842,
+        0.288846,
+        0.938229,
+        0.160369,
+        0.245664,
+        0.497405,
+        0.60637,
+        0.274534
+      ]
+    },
+    {
+      "user_id": "U0185",
+      "interests": [
+        0.179993,
+        0.366516,
+        0.429319,
+        0.399588,
+        0.583336,
+        0.897931,
+        0.399087,
+        0.371865
+      ]
+    },
+    {
+      "user_id": "U0186",
+      "interests": [
+        0.755252,
+        0.590783,
+        0.244418,
+        0.196377,
+        0.215587,
+        0.307095,
+        0.344159,
+        0.292815
+      ]
+    },
+    {
+      "user_id": "U0187",
+      "interests": [
+        0.864392,
+        0.284833,
+        0.252147,
+        0.28573,
+        0.179645,
+        0.553917,
+        0.466823,
+        0.492361
+      ]
+    },
+    {
+      "user_id": "U0188",
+      "interests": [
+        0.645007,
+        0.322593,
+        0.799318,
+        0.302137,
+        0.297386,
+        0.319481,
+        0.176922,
+        0.238095
+      ]
+    },
+    {
+      "user_id": "U0189",
+      "interests": [
+        0.18744,
+        0.691902,
+        0.482088,
+        0.266276,
+        0.367067,
+        0.913095,
+        0.26534,
+        0.267158
+      ]
+    },
+    {
+      "user_id": "U0190",
+      "interests": [
+        0.635176,
+        0.481548,
+        0.220298,
+        0.259964,
+        0.487601,
+        0.489054,
+        0.252007,
+        0.848201
+      ]
+    },
+    {
+      "user_id": "U0191",
+      "interests": [
+        0.435773,
+        0.940601,
+        0.189861,
+        0.347348,
+        0.612324,
+        0.34097,
+        0.388599,
+        0.342535
+      ]
+    },
+    {
+      "user_id": "U0192",
+      "interests": [
+        0.251966,
+        0.392492,
+        0.663047,
+        0.42848,
+        0.2932,
+        0.881733,
+        0.371668,
+        0.234707
+      ]
+    },
+    {
+      "user_id": "U0193",
+      "interests": [
+        0.6991,
+        0.317732,
+        0.290282,
+        0.327314,
+        0.472137,
+        0.392098,
+        0.821906,
+        0.426752
+      ]
+    },
+    {
+      "user_id": "U0194",
+      "interests": [
+        0.179744,
+        0.419134,
+        0.380161,
+        0.274253,
+        0.829924,
+        0.670537,
+        0.494263,
+        0.387115
+      ]
+    },
+    {
+      "user_id": "U0195",
+      "interests": [
+        0.153692,
+        0.240558,
+        0.637718,
+        0.331579,
+        0.353181,
+        0.351332,
+        0.306022,
+        0.904468
+      ]
+    },
+    {
+      "user_id": "U0196",
+      "interests": [
+        0.158597,
+        0.186592,
+        0.561373,
+        0.486605,
+        0.841067,
+        0.479237,
+        0.199586,
+        0.259162
+      ]
+    },
+    {
+      "user_id": "U0197",
+      "interests": [
+        0.303358,
+        0.393867,
+        0.261618,
+        0.552871,
+        0.885428,
+        0.19028,
+        0.447213,
+        0.376789
+      ]
+    },
+    {
+      "user_id": "U0198",
+      "interests": [
+        0.211059,
+        0.525838,
+        0.345947,
+        0.485462,
+        0.231149,
+        0.291767,
+        0.214558,
+        0.836427
+      ]
+    },
+    {
+      "user_id": "U0199",
+      "interests": [
+        0.357271,
+        0.557392,
+        0.396657,
+        0.222025,
+        0.413314,
+        0.924396,
+        0.171897,
+        0.185613
+      ]
+    },
+    {
+      "user_id": "U0200",
+      "interests": [
+        0.241824,
+        0.451923,
+        0.919104,
+        0.373688,
+        0.643473,
+        0.363958,
+        0.355452,
+        0.271774
+      ]
+    },
+    {
+      "user_id": "U0201",
+      "interests": [
+        0.254106,
+        0.36507,
+        0.179663,
+        0.196882,
+        0.191252,
+        0.603648,
+        0.852165,
+        0.392703
+      ]
+    },
+    {
+      "user_id": "U0202",
+      "interests": [
+        0.812916,
+        0.372426,
+        0.392702,
+        0.375841,
+        0.6102,
+        0.344219,
+        0.321375,
+        0.199104
+      ]
+    },
+    {
+      "user_id": "U0203",
+      "interests": [
+        0.917978,
+        0.197787,
+        0.435326,
+        0.48734,
+        0.61774,
+        0.323239,
+        0.389644,
+        0.295471
+      ]
+    },
+    {
+      "user_id": "U0204",
+      "interests": [
+        0.859945,
+        0.542642,
+        0.246199,
+        0.338163,
+        0.208873,
+        0.310062,
+        0.409881,
+        0.418072
+      ]
+    },
+    {
+      "user_id": "U0205",
+      "interests": [
+        0.916014,
+        0.278402,
+        0.437914,
+        0.164564,
+        0.401643,
+        0.341224,
+        0.670269,
+        0.185846
+      ]
+    },
+    {
+      "user_id": "U0206",
+      "interests": [
+        0.307406,
+        0.272002,
+        0.867585,
+        0.303674,
+        0.497885,
+        0.421471,
+        0.232931,
+        0.590126
+      ]
+    },
+    {
+      "user_id": "U0207",
+      "interests": [
+        0.208094,
+        0.198732,
+        0.222317,
+        0.22243,
+        0.660811,
+        0.272785,
+        0.814731,
+        0.338569
+      ]
+    },
+    {
+      "user_id": "U0208",
+      "interests": [
+        0.450306,
+        0.545378,
+        0.92341,
+        0.183329,
+        0.48697,
+        0.424992,
+        0.471569,
+        0.49737
+      ]
+    },
+    {
+      "user_id": "U0209",
+      "interests": [
+        0.398988,
+        0.646726,
+        0.416516,
+        0.386682,
+        0.321311,
+        0.352099,
+        0.840398,
+        0.294979
+      ]
+    },
+    {
+      "user_id": "U0210",
+      "interests": [
+        0.666186,
+        0.247379,
+        0.477718,
+        0.279175,
+        0.482589,
+        0.264551,
+        0.150866,
+        0.896545
+      ]
+    },
+    {
+      "user_id": "U0211",
+      "interests": [
+        0.275378,
+        0.172166,
+        0.337049,
+        0.22624,
+        0.817551,
+        0.224148,
+        0.635587,
+        0.43992
+      ]
+    },
+    {
+      "user_id": "U0212",
+      "interests": [
+        0.270309,
+        0.388893,
+        0.166943,
+        0.520135,
+        0.838257,
+        0.310854,
+        0.193483,
+        0.450178
+      ]
+    },
+    {
+      "user_id": "U0213",
+      "interests": [
+        0.391007,
+        0.70076,
+        0.377499,
+        0.205642,
+        0.476454,
+        0.245907,
+        0.379106,
+        0.824369
+      ]
+    },
+    {
+      "user_id": "U0214",
+      "interests": [
+        0.256928,
+        0.795238,
+        0.23195,
+        0.37942,
+        0.655997,
+        0.15038,
+        0.316882,
+        0.196445
+      ]
+    },
+    {
+      "user_id": "U0215",
+      "interests": [
+        0.81267,
+        0.495854,
+        0.29781,
+        0.196261,
+        0.17479,
+        0.284074,
+        0.696198,
+        0.18585
+      ]
+    },
+    {
+      "user_id": "U0216",
+      "interests": [
+        0.894486,
+        0.196601,
+        0.497529,
+        0.199999,
+        0.335678,
+        0.152966,
+        0.645616,
+        0.304035
+      ]
+    },
+    {
+      "user_id": "U0217",
+      "interests": [
+        0.390298,
+        0.812901,
+        0.180341,
+        0.185163,
+        0.547966,
+        0.356351,
+        0.284411,
+        0.487137
+      ]
+    },
+    {
+      "user_id": "U0218",
+      "interests": [
+        0.621905,
+        0.360003,
+        0.85355,
+        0.422639,
+        0.391667,
+        0.446762,
+        0.380442,
+        0.255577
+      ]
+    },
+    {
+      "user_id": "U0219",
+      "interests": [
+        0.169099,
+        0.717377,
+        0.484135,
+        0.323211,
+        0.18946,
+        0.324854,
+        0.945539,
+        0.3349
+      ]
+    },
+    {
+      "user_id": "U0220",
+      "interests": [
+        0.572437,
+        0.348933,
+        0.277894,
+        0.38903,
+        0.416954,
+        0.484059,
+        0.419628,
+        0.763507
+      ]
+    },
+    {
+      "user_id": "U0221",
+      "interests": [
+        0.873209,
+        0.575494,
+        0.37,
+        0.325367,
+        0.295401,
+        0.395634,
+        0.17885,
+        0.337798
+      ]
+    },
+    {
+      "user_id": "U0222",
+      "interests": [
+        0.221119,
+        0.432821,
+        0.889735,
+        0.286756,
+        0.665992,
+        0.442084,
+        0.388369,
+        0.17314
+      ]
+    },
+    {
+      "user_id": "U0223",
+      "interests": [
+        0.6603,
+        0.302069,
+        0.30868,
+        0.363091,
+        0.258252,
+        0.409593,
+        0.89158,
+        0.191805
+      ]
+    },
+    {
+      "user_id": "U0224",
+      "interests": [
+        0.333052,
+        0.904286,
+        0.402268,
+        0.208437,
+        0.194426,
+        0.423393,
+        0.244068,
+        0.525871
+      ]
+    },
+    {
+      "user_id": "U0225",
+      "interests": [
+        0.172355,
+        0.571023,
+        0.351828,
+        0.176975,
+        0.309319,
+        0.276043,
+        0.823538,
+        0.34841
+      ]
+    },
+    {
+      "user_id": "U0226",
+      "interests": [
+        0.780017,
+        0.229942,
+        0.328089,
+        0.165413,
+        0.452025,
+        0.706232,
+        0.315118,
+        0.284043
+      ]
+    },
+    {
+      "user_id": "U0227",
+      "interests": [
+        0.469882,
+        0.409233,
+        0.296779,
+        0.262631,
+        0.620408,
+        0.402101,
+        0.824562,
+        0.17726
+      ]
+    },
+    {
+      "user_id": "U0228",
+      "interests": [
+        0.431518,
+        0.521594,
+        0.483928,
+        0.174124,
+        0.312783,
+        0.248807,
+        0.445696,
+        0.860618
+      ]
+    },
+    {
+      "user_id": "U0229",
+      "interests": [
+        0.256368,
+        0.902096,
+        0.312374,
+        0.357092,
+        0.322676,
+        0.569025,
+        0.218398,
+        0.465155
+      ]
+    },
+    {
+      "user_id": "U0230",
+      "interests": [
+        0.895443,
+        0.271248,
+        0.443851,
+        0.45702,
+        0.54079,
+        0.150512,
+        0.380056,
+        0.447152
+      ]
+    },
+    {
+      "user_id": "U0231",
+      "interests": [
+        0.32221,
+        0.594498,
+        0.498936,
+        0.399078,
+        0.890169,
+        0.472446,
+        0.464051,
+        0.331916
+      ]
+    },
+    {
+      "user_id": "U0232",
+      "interests": [
+        0.583002,
+        0.19673,
+        0.436987,
+        0.176191,
+        0.348737,
+        0.302244,
+        0.487476,
+        0.802198
+      ]
+    },
+    {
+      "user_id": "U0233",
+      "interests": [
+        0.407374,
+        0.26132,
+        0.245185,
+        0.176141,
+        0.220949,
+        0.613211,
+        0.782875,
+        0.204394
+      ]
+    },
+    {
+      "user_id": "U0234",
+      "interests": [
+        0.487622,
+        0.222673,
+        0.257908,
+        0.889376,
+        0.528066,
+        0.205165,
+        0.390119,
+        0.439235
+      ]
+    },
+    {
+      "user_id": "U0235",
+      "interests": [
+        0.181925,
+        0.236877,
+        0.61044,
+        0.329711,
+        0.387014,
+        0.241058,
+        0.830878,
+        0.160879
+      ]
+    },
+    {
+      "user_id": "U0236",
+      "interests": [
+        0.311715,
+        0.64606,
+        0.198928,
+        0.154185,
+        0.44063,
+        0.493899,
+        0.824448,
+        0.438286
+      ]
+    },
+    {
+      "user_id": "U0237",
+      "interests": [
+        0.240587,
+        0.434461,
+        0.15763,
+        0.172565,
+        0.58631,
+        0.915871,
+        0.195077,
+        0.466777
+      ]
+    },
+    {
+      "user_id": "U0238",
+      "interests": [
+        0.78743,
+        0.350859,
+        0.43759,
+        0.28825,
+        0.575971,
+        0.389125,
+        0.210483,
+        0.225151
+      ]
+    },
+    {
+      "user_id": "U0239",
+      "interests": [
+        0.696931,
+        0.236025,
+        0.253287,
+        0.294197,
+        0.342741,
+        0.171343,
+        0.247922,
+        0.789892
+      ]
+    },
+    {
+      "user_id": "U0240",
+      "interests": [
+        0.430759,
+        0.428196,
+        0.496291,
+        0.423671,
+        0.850479,
+        0.597676,
+        0.319638,
+        0.469437
+      ]
+    },
+    {
+      "user_id": "U0241",
+      "interests": [
+        0.226657,
+        0.944796,
+        0.540027,
+        0.170507,
+        0.497036,
+        0.335301,
+        0.418395,
+        0.499862
+      ]
+    },
+    {
+      "user_id": "U0242",
+      "interests": [
+        0.4357,
+        0.689044,
+        0.169568,
+        0.498737,
+        0.226794,
+        0.917844,
+        0.429087,
+        0.274182
+      ]
+    },
+    {
+      "user_id": "U0243",
+      "interests": [
+        0.432174,
+        0.787647,
+        0.469893,
+        0.159872,
+        0.395196,
+        0.717601,
+        0.347262,
+        0.347088
+      ]
+    },
+    {
+      "user_id": "U0244",
+      "interests": [
+        0.258169,
+        0.321653,
+        0.18159,
+        0.546098,
+        0.226583,
+        0.334257,
+        0.150239,
+        0.790293
+      ]
+    },
+    {
+      "user_id": "U0245",
+      "interests": [
+        0.445499,
+        0.263256,
+        0.15767,
+        0.355313,
+        0.471028,
+        0.421028,
+        0.942112,
+        0.594718
+      ]
+    },
+    {
+      "user_id": "U0246",
+      "interests": [
+        0.185361,
+        0.255618,
+        0.713749,
+        0.205126,
+        0.482043,
+        0.427145,
+        0.486232,
+        0.784841
+      ]
+    },
+    {
+      "user_id": "U0247",
+      "interests": [
+        0.425447,
+        0.228133,
+        0.356133,
+        0.211373,
+        0.257388,
+        0.939758,
+        0.194572,
+        0.70974
+      ]
+    },
+    {
+      "user_id": "U0248",
+      "interests": [
+        0.487814,
+        0.161334,
+        0.360836,
+        0.778129,
+        0.488636,
+        0.227313,
+        0.347943,
+        0.669069
+      ]
+    },
+    {
+      "user_id": "U0249",
+      "interests": [
+        0.208761,
+        0.799908,
+        0.181054,
+        0.398138,
+        0.373686,
+        0.460329,
+        0.30632,
+        0.533559
+      ]
+    },
+    {
+      "user_id": "U0250",
+      "interests": [
+        0.615898,
+        0.285078,
+        0.770286,
+        0.489186,
+        0.459593,
+        0.322579,
+        0.282549,
+        0.341108
+      ]
+    },
+    {
+      "user_id": "U0251",
+      "interests": [
+        0.390506,
+        0.20693,
+        0.175798,
+        0.446017,
+        0.595092,
+        0.261551,
+        0.784021,
+        0.17597
+      ]
+    },
+    {
+      "user_id": "U0252",
+      "interests": [
+        0.464343,
+        0.182587,
+        0.357911,
+        0.364776,
+        0.551421,
+        0.160848,
+        0.927951,
+        0.207749
+      ]
+    },
+    {
+      "user_id": "U0253",
+      "interests": [
+        0.864354,
+        0.394019,
+        0.687971,
+        0.405491,
+        0.242843,
+        0.248533,
+        0.233142,
+        0.167372
+      ]
+    },
+    {
+      "user_id": "U0254",
+      "interests": [
+        0.299662,
+        0.766387,
+        0.381707,
+        0.688754,
+        0.219886,
+        0.159007,
+        0.209791,
+        0.252134
+      ]
+    },
+    {
+      "user_id": "U0255",
+      "interests": [
+        0.321184,
+        0.381364,
+        0.802659,
+        0.340444,
+        0.613012,
+        0.459922,
+        0.279291,
+        0.306021
+      ]
+    },
+    {
+      "user_id": "U0256",
+      "interests": [
+        0.171574,
+        0.86072,
+        0.688159,
+        0.179998,
+        0.270327,
+        0.339507,
+        0.489747,
+        0.356404
+      ]
+    },
+    {
+      "user_id": "U0257",
+      "interests": [
+        0.33743,
+        0.453413,
+        0.700091,
+        0.458579,
+        0.316692,
+        0.177634,
+        0.85042,
+        0.400007
+      ]
+    },
+    {
+      "user_id": "U0258",
+      "interests": [
+        0.367096,
+        0.192099,
+        0.415016,
+        0.210508,
+        0.717656,
+        0.490258,
+        0.834675,
+        0.194165
+      ]
+    },
+    {
+      "user_id": "U0259",
+      "interests": [
+        0.369529,
+        0.441938,
+        0.24026,
+        0.468782,
+        0.815225,
+        0.173454,
+        0.285835,
+        0.57524
+      ]
+    },
+    {
+      "user_id": "U0260",
+      "interests": [
+        0.425293,
+        0.36807,
+        0.332897,
+        0.296858,
+        0.93793,
+        0.20187,
+        0.355777,
+        0.704986
+      ]
+    },
+    {
+      "user_id": "U0261",
+      "interests": [
+        0.548771,
+        0.337472,
+        0.270354,
+        0.293812,
+        0.805083,
+        0.319955,
+        0.363137,
+        0.163113
+      ]
+    },
+    {
+      "user_id": "U0262",
+      "interests": [
+        0.163574,
+        0.461351,
+        0.266023,
+        0.233153,
+        0.411012,
+        0.913477,
+        0.580611,
+        0.157082
+      ]
+    },
+    {
+      "user_id": "U0263",
+      "interests": [
+        0.393664,
+        0.184376,
+        0.833355,
+        0.197035,
+        0.649111,
+        0.305089,
+        0.439038,
+        0.244297
+      ]
+    },
+    {
+      "user_id": "U0264",
+      "interests": [
+        0.438389,
+        0.851359,
+        0.54713,
+        0.453516,
+        0.437356,
+        0.330344,
+        0.20564,
+        0.258893
+      ]
+    },
+    {
+      "user_id": "U0265",
+      "interests": [
+        0.160132,
+        0.217467,
+        0.441525,
+        0.442942,
+        0.237322,
+        0.309757,
+        0.804795,
+        0.684701
+      ]
+    },
+    {
+      "user_id": "U0266",
+      "interests": [
+        0.193356,
+        0.160697,
+        0.280363,
+        0.357915,
+        0.782703,
+        0.698898,
+        0.355408,
+        0.272416
+      ]
+    },
+    {
+      "user_id": "U0267",
+      "interests": [
+        0.249774,
+        0.285298,
+        0.207018,
+        0.35029,
+        0.601901,
+        0.449989,
+        0.803817,
+        0.387193
+      ]
+    },
+    {
+      "user_id": "U0268",
+      "interests": [
+        0.811092,
+        0.153114,
+        0.46903,
+        0.37658,
+        0.3604,
+        0.152962,
+        0.713405,
+        0.43178
+      ]
+    },
+    {
+      "user_id": "U0269",
+      "interests": [
+        0.281766,
+        0.272048,
+        0.652471,
+        0.313344,
+        0.387019,
+        0.852303,
+        0.289003,
+        0.185809
+      ]
+    },
+    {
+      "user_id": "U0270",
+      "interests": [
+        0.37657,
+        0.363168,
+        0.662219,
+        0.187837,
+        0.172343,
+        0.495926,
+        0.802229,
+        0.451522
+      ]
+    },
+    {
+      "user_id": "U0271",
+      "interests": [
+        0.202475,
+        0.417916,
+        0.65108,
+        0.4319,
+        0.430827,
+        0.360012,
+        0.381186,
+        0.894257
+      ]
+    },
+    {
+      "user_id": "U0272",
+      "interests": [
+        0.296498,
+        0.676979,
+        0.162362,
+        0.397824,
+        0.350215,
+        0.21647,
+        0.404292,
+        0.856927
+      ]
+    },
+    {
+      "user_id": "U0273",
+      "interests": [
+        0.32756,
+        0.445897,
+        0.444224,
+        0.456773,
+        0.213398,
+        0.672584,
+        0.19478,
+        0.911669
+      ]
+    },
+    {
+      "user_id": "U0274",
+      "interests": [
+        0.267471,
+        0.80881,
+        0.274349,
+        0.410473,
+        0.25748,
+        0.425832,
+        0.690243,
+        0.241196
+      ]
+    },
+    {
+      "user_id": "U0275",
+      "interests": [
+        0.354251,
+        0.480505,
+        0.174926,
+        0.461299,
+        0.760812,
+        0.453624,
+        0.283584,
+        0.690848
+      ]
+    },
+    {
+      "user_id": "U0276",
+      "interests": [
+        0.876207,
+        0.349291,
+        0.555365,
+        0.31015,
+        0.260734,
+        0.400484,
+        0.422629,
+        0.320653
+      ]
+    },
+    {
+      "user_id": "U0277",
+      "interests": [
+        0.600679,
+        0.416418,
+        0.209012,
+        0.417569,
+        0.321352,
+        0.876698,
+        0.180814,
+        0.365068
+      ]
+    },
+    {
+      "user_id": "U0278",
+      "interests": [
+        0.163204,
+        0.219795,
+        0.569765,
+        0.154927,
+        0.262775,
+        0.44163,
+        0.216702,
+        0.875337
+      ]
+    },
+    {
+      "user_id": "U0279",
+      "interests": [
+        0.195126,
+        0.284243,
+        0.587567,
+        0.208457,
+        0.438345,
+        0.869274,
+        0.25179,
+        0.404741
+      ]
+    },
+    {
+      "user_id": "U0280",
+      "interests": [
+        0.269956,
+        0.465484,
+        0.275738,
+        0.215949,
+        0.48183,
+        0.471372,
+        0.546241,
+        0.895434
+      ]
+    },
+    {
+      "user_id": "U0281",
+      "interests": [
+        0.209145,
+        0.278307,
+        0.377689,
+        0.163077,
+        0.652394,
+        0.239526,
+        0.948936,
+        0.167005
+      ]
+    },
+    {
+      "user_id": "U0282",
+      "interests": [
+        0.652333,
+        0.295871,
+        0.283089,
+        0.341549,
+        0.316039,
+        0.810223,
+        0.393317,
+        0.370609
+      ]
+    },
+    {
+      "user_id": "U0283",
+      "interests": [
+        0.361972,
+        0.55995,
+        0.440728,
+        0.18672,
+        0.401568,
+        0.789729,
+        0.189904,
+        0.187192
+      ]
+    },
+    {
+      "user_id": "U0284",
+      "interests": [
+        0.220586,
+        0.396203,
+        0.750548,
+        0.163792,
+        0.323724,
+        0.654327,
+        0.476594,
+        0.265711
+      ]
+    },
+    {
+      "user_id": "U0285",
+      "interests": [
+        0.384158,
+        0.202201,
+        0.181529,
+        0.329097,
+        0.403247,
+        0.185452,
+        0.579204,
+        0.947733
+      ]
+    },
+    {
+      "user_id": "U0286",
+      "interests": [
+        0.6904,
+        0.163806,
+        0.251699,
+        0.430559,
+        0.759178,
+        0.408489,
+        0.183249,
+        0.415371
+      ]
+    },
+    {
+      "user_id": "U0287",
+      "interests": [
+        0.574367,
+        0.3032,
+        0.367632,
+        0.457466,
+        0.182533,
+        0.942462,
+        0.214004,
+        0.290272
+      ]
+    },
+    {
+      "user_id": "U0288",
+      "interests": [
+        0.429965,
+        0.377096,
+        0.833206,
+        0.18957,
+        0.393659,
+        0.170526,
+        0.479863,
+        0.63815
+      ]
+    },
+    {
+      "user_id": "U0289",
+      "interests": [
+        0.213441,
+        0.282913,
+        0.27551,
+        0.160086,
+        0.542587,
+        0.443488,
+        0.93408,
+        0.195729
+      ]
+    },
+    {
+      "user_id": "U0290",
+      "interests": [
+        0.58766,
+        0.259983,
+        0.396599,
+        0.883969,
+        0.418635,
+        0.351827,
+        0.347754,
+        0.492263
+      ]
+    },
+    {
+      "user_id": "U0291",
+      "interests": [
+        0.183335,
+        0.3816,
+        0.237002,
+        0.271012,
+        0.947558,
+        0.284707,
+        0.530913,
+        0.34542
+      ]
+    },
+    {
+      "user_id": "U0292",
+      "interests": [
+        0.648663,
+        0.448155,
+        0.454295,
+        0.176203,
+        0.322077,
+        0.794541,
+        0.489551,
+        0.167623
+      ]
+    },
+    {
+      "user_id": "U0293",
+      "interests": [
+        0.310683,
+        0.602468,
+        0.306835,
+        0.770529,
+        0.306474,
+        0.191547,
+        0.324081,
+        0.378681
+      ]
+    },
+    {
+      "user_id": "U0294",
+      "interests": [
+        0.530855,
+        0.361471,
+        0.366673,
+        0.256609,
+        0.822668,
+        0.222398,
+        0.385016,
+        0.482624
+      ]
+    },
+    {
+      "user_id": "U0295",
+      "interests": [
+        0.346053,
+        0.818271,
+        0.315597,
+        0.380009,
+        0.685977,
+        0.189908,
+        0.415762,
+        0.227611
+      ]
+    },
+    {
+      "user_id": "U0296",
+      "interests": [
+        0.332695,
+        0.395734,
+        0.557509,
+        0.207454,
+        0.199157,
+        0.4009,
+        0.402546,
+        0.87217
+      ]
+    },
+    {
+      "user_id": "U0297",
+      "interests": [
+        0.309966,
+        0.423497,
+        0.610101,
+        0.187718,
+        0.295065,
+        0.474319,
+        0.443113,
+        0.904429
+      ]
+    },
+    {
+      "user_id": "U0298",
+      "interests": [
+        0.197123,
+        0.32459,
+        0.335628,
+        0.167,
+        0.477358,
+        0.934232,
+        0.319026,
+        0.55544
+      ]
+    },
+    {
+      "user_id": "U0299",
+      "interests": [
+        0.194934,
+        0.285592,
+        0.360191,
+        0.458944,
+        0.902475,
+        0.284632,
+        0.574719,
+        0.470569
+      ]
+    },
+    {
+      "user_id": "U0300",
+      "interests": [
+        0.308496,
+        0.19668,
+        0.294461,
+        0.395005,
+        0.411949,
+        0.25462,
+        0.707102,
+        0.892375
+      ]
+    },
+    {
+      "user_id": "U0301",
+      "interests": [
+        0.368459,
+        0.584476,
+        0.270853,
+        0.385331,
+        0.493467,
+        0.888862,
+        0.485414,
+        0.326363
+      ]
+    },
+    {
+      "user_id": "U0302",
+      "interests": [
+        0.911661,
+        0.349723,
+        0.383505,
+        0.296117,
+        0.624546,
+        0.444486,
+        0.250075,
+        0.446555
+      ]
+    },
+    {
+      "user_id": "U0303",
+      "interests": [
+        0.809028,
+        0.219966,
+        0.670719,
+        0.206327,
+        0.250315,
+        0.237696,
+        0.443784,
+        0.391708
+      ]
+    },
+    {
+      "user_id": "U0304",
+      "interests": [
+        0.909764,
+        0.453812,
+        0.408822,
+        0.452695,
+        0.409844,
+        0.346445,
+        0.577528,
+        0.424508
+      ]
+    },
+    {
+      "user_id": "U0305",
+      "interests": [
+        0.285644,
+        0.484846,
+        0.491538,
+        0.259429,
+        0.343244,
+        0.906185,
+        0.237969,
+        0.694024
+      ]
+    },
+    {
+      "user_id": "U0306",
+      "interests": [
+        0.39662,
+        0.376671,
+        0.414288,
+        0.341315,
+        0.361185,
+        0.421651,
+        0.785485,
+        0.656532
+      ]
+    },
+    {
+      "user_id": "U0307",
+      "interests": [
+        0.329846,
+        0.891938,
+        0.550961,
+        0.34481,
+        0.195523,
+        0.354395,
+        0.239256,
+        0.265697
+      ]
+    },
+    {
+      "user_id": "U0308",
+      "interests": [
+        0.167799,
+        0.813572,
+        0.365463,
+        0.563992,
+        0.321693,
+        0.350437,
+        0.27533,
+        0.424411
+      ]
+    },
+    {
+      "user_id": "U0309",
+      "interests": [
+        0.670531,
+        0.793689,
+        0.337963,
+        0.182181,
+        0.227419,
+        0.224674,
+        0.266159,
+        0.276279
+      ]
+    },
+    {
+      "user_id": "U0310",
+      "interests": [
+        0.438291,
+        0.493397,
+        0.153081,
+        0.384128,
+        0.941779,
+        0.466574,
+        0.364795,
+        0.65651
+      ]
+    },
+    {
+      "user_id": "U0311",
+      "interests": [
+        0.480746,
+        0.285057,
+        0.839111,
+        0.24899,
+        0.468968,
+        0.437738,
+        0.281235,
+        0.52877
+      ]
+    },
+    {
+      "user_id": "U0312",
+      "interests": [
+        0.329863,
+        0.69299,
+        0.208588,
+        0.484697,
+        0.338291,
+        0.152566,
+        0.172915,
+        0.904716
+      ]
+    },
+    {
+      "user_id": "U0313",
+      "interests": [
+        0.586343,
+        0.39596,
+        0.491678,
+        0.841845,
+        0.376296,
+        0.478913,
+        0.411412,
+        0.203814
+      ]
+    },
+    {
+      "user_id": "U0314",
+      "interests": [
+        0.753378,
+        0.65466,
+        0.351237,
+        0.229676,
+        0.240527,
+        0.285811,
+        0.370576,
+        0.301559
+      ]
+    },
+    {
+      "user_id": "U0315",
+      "interests": [
+        0.366422,
+        0.414586,
+        0.354963,
+        0.395309,
+        0.81027,
+        0.537301,
+        0.187147,
+        0.425412
+      ]
+    },
+    {
+      "user_id": "U0316",
+      "interests": [
+        0.28829,
+        0.381253,
+        0.548815,
+        0.336714,
+        0.197734,
+        0.286847,
+        0.942027,
+        0.341004
+      ]
+    },
+    {
+      "user_id": "U0317",
+      "interests": [
+        0.428256,
+        0.405264,
+        0.280596,
+        0.482313,
+        0.343733,
+        0.869331,
+        0.193132,
+        0.62743
+      ]
+    },
+    {
+      "user_id": "U0318",
+      "interests": [
+        0.411904,
+        0.466241,
+        0.558865,
+        0.294429,
+        0.376076,
+        0.329393,
+        0.206334,
+        0.91695
+      ]
+    },
+    {
+      "user_id": "U0319",
+      "interests": [
+        0.448288,
+        0.76964,
+        0.476329,
+        0.49801,
+        0.311443,
+        0.342383,
+        0.665118,
+        0.173577
+      ]
+    },
+    {
+      "user_id": "U0320",
+      "interests": [
+        0.194875,
+        0.379416,
+        0.636834,
+        0.366831,
+        0.811135,
+        0.261225,
+        0.307726,
+        0.36572
+      ]
+    },
+    {
+      "user_id": "U0321",
+      "interests": [
+        0.260717,
+        0.299908,
+        0.666595,
+        0.236161,
+        0.776861,
+        0.408936,
+        0.302643,
+        0.444039
+      ]
+    },
+    {
+      "user_id": "U0322",
+      "interests": [
+        0.27556,
+        0.256915,
+        0.343085,
+        0.572647,
+        0.36232,
+        0.444628,
+        0.45055,
+        0.857724
+      ]
+    },
+    {
+      "user_id": "U0323",
+      "interests": [
+        0.628694,
+        0.156521,
+        0.327512,
+        0.160918,
+        0.353662,
+        0.291797,
+        0.356513,
+        0.860319
+      ]
+    },
+    {
+      "user_id": "U0324",
+      "interests": [
+        0.421319,
+        0.278037,
+        0.228157,
+        0.620433,
+        0.406629,
+        0.25185,
+        0.312645,
+        0.829357
+      ]
+    },
+    {
+      "user_id": "U0325",
+      "interests": [
+        0.432289,
+        0.364913,
+        0.208045,
+        0.329948,
+        0.306177,
+        0.943547,
+        0.667184,
+        0.380795
+      ]
+    },
+    {
+      "user_id": "U0326",
+      "interests": [
+        0.226587,
+        0.320675,
+        0.610929,
+        0.279302,
+        0.843935,
+        0.222371,
+        0.467704,
+        0.276438
+      ]
+    },
+    {
+      "user_id": "U0327",
+      "interests": [
+        0.880735,
+        0.396308,
+        0.332481,
+        0.440377,
+        0.442205,
+        0.242161,
+        0.340523,
+        0.593059
+      ]
+    },
+    {
+      "user_id": "U0328",
+      "interests": [
+        0.330832,
+        0.281715,
+        0.467535,
+        0.33073,
+        0.273514,
+        0.870842,
+        0.620367,
+        0.318739
+      ]
+    },
+    {
+      "user_id": "U0329",
+      "interests": [
+        0.912235,
+        0.375217,
+        0.664051,
+        0.215417,
+        0.276778,
+        0.401056,
+        0.191416,
+        0.230621
+      ]
+    },
+    {
+      "user_id": "U0330",
+      "interests": [
+        0.223746,
+        0.206436,
+        0.441678,
+        0.634454,
+        0.757838,
+        0.35072,
+        0.206395,
+        0.370339
+      ]
+    },
+    {
+      "user_id": "U0331",
+      "interests": [
+        0.76715,
+        0.485383,
+        0.609841,
+        0.347262,
+        0.156517,
+        0.401842,
+        0.381611,
+        0.249209
+      ]
+    },
+    {
+      "user_id": "U0332",
+      "interests": [
+        0.209698,
+        0.440627,
+        0.360294,
+        0.428116,
+        0.437159,
+        0.213659,
+        0.588534,
+        0.894837
+      ]
+    },
+    {
+      "user_id": "U0333",
+      "interests": [
+        0.230435,
+        0.284912,
+        0.188,
+        0.220822,
+        0.76926,
+        0.615174,
+        0.296928,
+        0.202346
+      ]
+    },
+    {
+      "user_id": "U0334",
+      "interests": [
+        0.649846,
+        0.326165,
+        0.191131,
+        0.318784,
+        0.195615,
+        0.904974,
+        0.439633,
+        0.463939
+      ]
+    },
+    {
+      "user_id": "U0335",
+      "interests": [
+        0.165203,
+        0.335436,
+        0.659342,
+        0.430805,
+        0.902308,
+        0.283433,
+        0.356167,
+        0.409488
+      ]
+    },
+    {
+      "user_id": "U0336",
+      "interests": [
+        0.907884,
+        0.23138,
+        0.635597,
+        0.249143,
+        0.456868,
+        0.293026,
+        0.216157,
+        0.398202
+      ]
+    },
+    {
+      "user_id": "U0337",
+      "interests": [
+        0.834712,
+        0.593129,
+        0.260566,
+        0.276794,
+        0.204173,
+        0.378052,
+        0.238771,
+        0.449242
+      ]
+    },
+    {
+      "user_id": "U0338",
+      "interests": [
+        0.41424,
+        0.29463,
+        0.818871,
+        0.318864,
+        0.279575,
+        0.344219,
+        0.661099,
+        0.257329
+      ]
+    },
+    {
+      "user_id": "U0339",
+      "interests": [
+        0.380749,
+        0.411735,
+        0.306308,
+        0.394759,
+        0.206628,
+        0.22506,
+        0.860115,
+        0.659411
+      ]
+    },
+    {
+      "user_id": "U0340",
+      "interests": [
+        0.527551,
+        0.151852,
+        0.181881,
+        0.200865,
+        0.474052,
+        0.766008,
+        0.172428,
+        0.22762
+      ]
+    },
+    {
+      "user_id": "U0341",
+      "interests": [
+        0.364888,
+        0.332352,
+        0.790341,
+        0.359115,
+        0.481001,
+        0.43708,
+        0.374102,
+        0.651377
+      ]
+    },
+    {
+      "user_id": "U0342",
+      "interests": [
+        0.161763,
+        0.719363,
+        0.330535,
+        0.231085,
+        0.209319,
+        0.162621,
+        0.781489,
+        0.150101
+      ]
+    },
+    {
+      "user_id": "U0343",
+      "interests": [
+        0.2883,
+        0.355128,
+        0.589619,
+        0.407924,
+        0.174016,
+        0.181558,
+        0.933002,
+        0.440418
+      ]
+    },
+    {
+      "user_id": "U0344",
+      "interests": [
+        0.362227,
+        0.709403,
+        0.4754,
+        0.351217,
+        0.241388,
+        0.292497,
+        0.187263,
+        0.80885
+      ]
+    },
+    {
+      "user_id": "U0345",
+      "interests": [
+        0.45664,
+        0.434602,
+        0.351213,
+        0.392967,
+        0.488119,
+        0.347109,
+        0.942248,
+        0.61177
+      ]
+    },
+    {
+      "user_id": "U0346",
+      "interests": [
+        0.159573,
+        0.190694,
+        0.173644,
+        0.371782,
+        0.941089,
+        0.623301,
+        0.230476,
+        0.260506
+      ]
+    },
+    {
+      "user_id": "U0347",
+      "interests": [
+        0.928863,
+        0.182553,
+        0.385794,
+        0.437376,
+        0.17661,
+        0.475989,
+        0.573815,
+        0.273738
+      ]
+    },
+    {
+      "user_id": "U0348",
+      "interests": [
+        0.468475,
+        0.32465,
+        0.219883,
+        0.4074,
+        0.45546,
+        0.551199,
+        0.220968,
+        0.873719
+      ]
+    },
+    {
+      "user_id": "U0349",
+      "interests": [
+        0.848468,
+        0.382198,
+        0.364839,
+        0.417485,
+        0.339516,
+        0.164792,
+        0.318802,
+        0.717072
+      ]
+    },
+    {
+      "user_id": "U0350",
+      "interests": [
+        0.321782,
+        0.494538,
+        0.470602,
+        0.248093,
+        0.227732,
+        0.351833,
+        0.628154,
+        0.845664
+      ]
+    },
+    {
+      "user_id": "U0351",
+      "interests": [
+        0.390219,
+        0.21118,
+        0.585087,
+        0.394386,
+        0.866202,
+        0.391224,
+        0.154137,
+        0.223763
+      ]
+    },
+    {
+      "user_id": "U0352",
+      "interests": [
+        0.341997,
+        0.690865,
+        0.314971,
+        0.364579,
+        0.278073,
+        0.824462,
+        0.223686,
+        0.395249
+      ]
+    },
+    {
+      "user_id": "U0353",
+      "interests": [
+        0.195899,
+        0.71183,
+        0.779169,
+        0.184954,
+        0.244482,
+        0.232532,
+        0.301277,
+        0.283309
+      ]
+    },
+    {
+      "user_id": "U0354",
+      "interests": [
+        0.211813,
+        0.862428,
+        0.498447,
+        0.447286,
+        0.330952,
+        0.402196,
+        0.633567,
+        0.255012
+      ]
+    },
+    {
+      "user_id": "U0355",
+      "interests": [
+        0.171013,
+        0.434836,
+        0.316789,
+        0.936369,
+        0.307449,
+        0.571543,
+        0.276337,
+        0.346123
+      ]
+    },
+    {
+      "user_id": "U0356",
+      "interests": [
+        0.884639,
+        0.487091,
+        0.617499,
+        0.351563,
+        0.377196,
+        0.211089,
+        0.423108,
+        0.274288
+      ]
+    },
+    {
+      "user_id": "U0357",
+      "interests": [
+        0.283375,
+        0.250283,
+        0.371099,
+        0.200697,
+        0.208651,
+        0.432701,
+        0.864328,
+        0.68978
+      ]
+    },
+    {
+      "user_id": "U0358",
+      "interests": [
+        0.822633,
+        0.260907,
+        0.637384,
+        0.243615,
+        0.375626,
+        0.244937,
+        0.305714,
+        0.451982
+      ]
+    },
+    {
+      "user_id": "U0359",
+      "interests": [
+        0.21436,
+        0.158085,
+        0.532758,
+        0.381708,
+        0.479153,
+        0.395244,
+        0.178023,
+        0.770602
+      ]
+    },
+    {
+      "user_id": "U0360",
+      "interests": [
+        0.159228,
+        0.288954,
+        0.417749,
+        0.179138,
+        0.569479,
+        0.204346,
+        0.379191,
+        0.811874
+      ]
+    },
+    {
+      "user_id": "U0361",
+      "interests": [
+        0.195947,
+        0.443481,
+        0.858117,
+        0.382242,
+        0.451129,
+        0.574483,
+        0.316654,
+        0.491244
+      ]
+    },
+    {
+      "user_id": "U0362",
+      "interests": [
+        0.394168,
+        0.211963,
+        0.359154,
+        0.370867,
+        0.811932,
+        0.347395,
+        0.333211,
+        0.589434
+      ]
+    },
+    {
+      "user_id": "U0363",
+      "interests": [
+        0.304651,
+        0.278024,
+        0.240932,
+        0.256251,
+        0.84384,
+        0.435383,
+        0.521663,
+        0.27036
+      ]
+    },
+    {
+      "user_id": "U0364",
+      "interests": [
+        0.316973,
+        0.153196,
+        0.300652,
+        0.252523,
+        0.230925,
+        0.152526,
+        0.59895,
+        0.862111
+      ]
+    },
+    {
+      "user_id": "U0365",
+      "interests": [
+        0.286403,
+        0.886928,
+        0.242043,
+        0.297784,
+        0.233847,
+        0.417588,
+        0.576935,
+        0.432651
+      ]
+    },
+    {
+      "user_id": "U0366",
+      "interests": [
+        0.294516,
+        0.448719,
+        0.213843,
+        0.251358,
+        0.372912,
+        0.523879,
+        0.787558,
+        0.367964
+      ]
+    },
+    {
+      "user_id": "U0367",
+      "interests": [
+        0.818383,
+        0.185796,
+        0.244218,
+        0.400319,
+        0.404487,
+        0.582315,
+        0.202739,
+        0.322753
+      ]
+    },
+    {
+      "user_id": "U0368",
+      "interests": [
+        0.31229,
+        0.426999,
+        0.265587,
+        0.445241,
+        0.483075,
+        0.169613,
+        0.844029,
+        0.558438
+      ]
+    },
+    {
+      "user_id": "U0369",
+      "interests": [
+        0.439888,
+        0.192687,
+        0.418851,
+        0.237137,
+        0.419929,
+        0.674199,
+        0.842167,
+        0.161729
+      ]
+    },
+    {
+      "user_id": "U0370",
+      "interests": [
+        0.315489,
+        0.388505,
+        0.259238,
+        0.263072,
+        0.800663,
+        0.164765,
+        0.478097,
+        0.647704
+      ]
+    },
+    {
+      "user_id": "U0371",
+      "interests": [
+        0.45228,
+        0.907829,
+        0.189525,
+        0.371518,
+        0.26358,
+        0.208576,
+        0.246635,
+        0.521786
+      ]
+    },
+    {
+      "user_id": "U0372",
+      "interests": [
+        0.949395,
+        0.358674,
+        0.27999,
+        0.181318,
+        0.205194,
+        0.181991,
+        0.645026,
+        0.475797
+      ]
+    },
+    {
+      "user_id": "U0373",
+      "interests": [
+        0.837744,
+        0.427013,
+        0.19404,
+        0.231436,
+        0.493586,
+        0.558593,
+        0.414844,
+        0.431934
+      ]
+    },
+    {
+      "user_id": "U0374",
+      "interests": [
+        0.197156,
+        0.464532,
+        0.66648,
+        0.303125,
+        0.25315,
+        0.819533,
+        0.216422,
+        0.215319
+      ]
+    },
+    {
+      "user_id": "U0375",
+      "interests": [
+        0.470066,
+        0.344082,
+        0.877605,
+        0.204259,
+        0.253485,
+        0.242172,
+        0.595809,
+        0.150252
+      ]
+    },
+    {
+      "user_id": "U0376",
+      "interests": [
+        0.630294,
+        0.84951,
+        0.233575,
+        0.402351,
+        0.380401,
+        0.338635,
+        0.285622,
+        0.333424
+      ]
+    },
+    {
+      "user_id": "U0377",
+      "interests": [
+        0.374316,
+        0.188662,
+        0.539751,
+        0.173338,
+        0.442318,
+        0.847074,
+        0.455722,
+        0.220728
+      ]
+    },
+    {
+      "user_id": "U0378",
+      "interests": [
+        0.380272,
+        0.334037,
+        0.39546,
+        0.239578,
+        0.791748,
+        0.362084,
+        0.618281,
+        0.475574
+      ]
+    },
+    {
+      "user_id": "U0379",
+      "interests": [
+        0.528131,
+        0.171245,
+        0.345307,
+        0.478385,
+        0.295584,
+        0.279174,
+        0.397952,
+        0.803163
+      ]
+    },
+    {
+      "user_id": "U0380",
+      "interests": [
+        0.875065,
+        0.486205,
+        0.183992,
+        0.55578,
+        0.336081,
+        0.216311,
+        0.334167,
+        0.237067
+      ]
+    },
+    {
+      "user_id": "U0381",
+      "interests": [
+        0.18693,
+        0.373519,
+        0.587503,
+        0.310552,
+        0.382835,
+        0.458988,
+        0.830311,
+        0.213139
+      ]
+    },
+    {
+      "user_id": "U0382",
+      "interests": [
+        0.305054,
+        0.895174,
+        0.260304,
+        0.497012,
+        0.263629,
+        0.280102,
+        0.417465,
+        0.641683
+      ]
+    },
+    {
+      "user_id": "U0383",
+      "interests": [
+        0.417998,
+        0.623522,
+        0.238931,
+        0.486578,
+        0.869153,
+        0.288982,
+        0.40421,
+        0.494035
+      ]
+    },
+    {
+      "user_id": "U0384",
+      "interests": [
+        0.255117,
+        0.22766,
+        0.705184,
+        0.157595,
+        0.437679,
+        0.391402,
+        0.246585,
+        0.861265
+      ]
+    },
+    {
+      "user_id": "U0385",
+      "interests": [
+        0.666853,
+        0.933576,
+        0.278479,
+        0.353754,
+        0.231548,
+        0.433876,
+        0.182167,
+        0.289929
+      ]
+    },
+    {
+      "user_id": "U0386",
+      "interests": [
+        0.210516,
+        0.438997,
+        0.391358,
+        0.351681,
+        0.467679,
+        0.535695,
+        0.865257,
+        0.405776
+      ]
+    },
+    {
+      "user_id": "U0387",
+      "interests": [
+        0.752287,
+        0.436,
+        0.295783,
+        0.453741,
+        0.454425,
+        0.229351,
+        0.675484,
+        0.360806
+      ]
+    },
+    {
+      "user_id": "U0388",
+      "interests": [
+        0.164414,
+        0.338975,
+        0.839123,
+        0.639026,
+        0.227279,
+        0.167682,
+        0.406053,
+        0.287509
+      ]
+    },
+    {
+      "user_id": "U0389",
+      "interests": [
+        0.251424,
+        0.674765,
+        0.196266,
+        0.178891,
+        0.850365,
+        0.167259,
+        0.289717,
+        0.179778
+      ]
+    },
+    {
+      "user_id": "U0390",
+      "interests": [
+        0.905354,
+        0.320751,
+        0.584682,
+        0.218635,
+        0.365599,
+        0.407484,
+        0.236186,
+        0.175075
+      ]
+    },
+    {
+      "user_id": "U0391",
+      "interests": [
+        0.718032,
+        0.298239,
+        0.271908,
+        0.262258,
+        0.357857,
+        0.158472,
+        0.256687,
+        0.873244
+      ]
+    },
+    {
+      "user_id": "U0392",
+      "interests": [
+        0.705346,
+        0.43636,
+        0.21989,
+        0.280837,
+        0.939788,
+        0.448467,
+        0.18933,
+        0.169088
+      ]
+    },
+    {
+      "user_id": "U0393",
+      "interests": [
+        0.154807,
+        0.392828,
+        0.188947,
+        0.307522,
+        0.157962,
+        0.571732,
+        0.854653,
+        0.22133
+      ]
+    },
+    {
+      "user_id": "U0394",
+      "interests": [
+        0.199472,
+        0.394564,
+        0.156436,
+        0.354052,
+        0.907838,
+        0.165219,
+        0.643593,
+        0.249405
+      ]
+    },
+    {
+      "user_id": "U0395",
+      "interests": [
+        0.879882,
+        0.286026,
+        0.244959,
+        0.448229,
+        0.381035,
+        0.566234,
+        0.156677,
+        0.453594
+      ]
+    },
+    {
+      "user_id": "U0396",
+      "interests": [
+        0.184861,
+        0.26041,
+        0.754298,
+        0.336046,
+        0.215246,
+        0.325228,
+        0.310295,
+        0.569478
+      ]
+    },
+    {
+      "user_id": "U0397",
+      "interests": [
+        0.28769,
+        0.204952,
+        0.645158,
+        0.27317,
+        0.912379,
+        0.232672,
+        0.492385,
+        0.325438
+      ]
+    },
+    {
+      "user_id": "U0398",
+      "interests": [
+        0.435201,
+        0.160313,
+        0.344229,
+        0.248068,
+        0.203098,
+        0.464011,
+        0.712121,
+        0.826441
+      ]
+    },
+    {
+      "user_id": "U0399",
+      "interests": [
+        0.2296,
+        0.234126,
+        0.203462,
+        0.489688,
+        0.628271,
+        0.777715,
+        0.339782,
+        0.222365
+      ]
+    },
+    {
+      "user_id": "U0400",
+      "interests": [
+        0.258149,
+        0.396798,
+        0.333332,
+        0.197338,
+        0.49849,
+        0.491522,
+        0.933422,
+        0.583499
+      ]
+    },
+    {
+      "user_id": "U0401",
+      "interests": [
+        0.191436,
+        0.261159,
+        0.457873,
+        0.404478,
+        0.838601,
+        0.458046,
+        0.294914,
+        0.706754
+      ]
+    },
+    {
+      "user_id": "U0402",
+      "interests": [
+        0.245829,
+        0.422688,
+        0.18737,
+        0.214661,
+        0.416857,
+        0.364194,
+        0.566437,
+        0.796182
+      ]
+    },
+    {
+      "user_id": "U0403",
+      "interests": [
+        0.390849,
+        0.316811,
+        0.558652,
+        0.361649,
+        0.399207,
+        0.777503,
+        0.448245,
+        0.322006
+      ]
+    },
+    {
+      "user_id": "U0404",
+      "interests": [
+        0.947126,
+        0.244451,
+        0.294565,
+        0.409828,
+        0.495885,
+        0.415222,
+        0.693426,
+        0.474486
+      ]
+    },
+    {
+      "user_id": "U0405",
+      "interests": [
+        0.310141,
+        0.236374,
+        0.638761,
+        0.164639,
+        0.898494,
+        0.283131,
+        0.259514,
+        0.364027
+      ]
+    },
+    {
+      "user_id": "U0406",
+      "interests": [
+        0.425422,
+        0.332227,
+        0.308063,
+        0.439454,
+        0.897034,
+        0.498543,
+        0.331546,
+        0.63154
+      ]
+    },
+    {
+      "user_id": "U0407",
+      "interests": [
+        0.167253,
+        0.251913,
+        0.289314,
+        0.256594,
+        0.760909,
+        0.623394,
+        0.297862,
+        0.364597
+      ]
+    },
+    {
+      "user_id": "U0408",
+      "interests": [
+        0.840177,
+        0.402926,
+        0.18961,
+        0.422556,
+        0.478245,
+        0.39364,
+        0.555776,
+        0.294746
+      ]
+    },
+    {
+      "user_id": "U0409",
+      "interests": [
+        0.220676,
+        0.309139,
+        0.237529,
+        0.392101,
+        0.467507,
+        0.772833,
+        0.60988,
+        0.19324
+      ]
+    },
+    {
+      "user_id": "U0410",
+      "interests": [
+        0.284431,
+        0.426873,
+        0.863098,
+        0.482414,
+        0.282538,
+        0.651906,
+        0.418891,
+        0.469288
+      ]
+    },
+    {
+      "user_id": "U0411",
+      "interests": [
+        0.212603,
+        0.776314,
+        0.296854,
+        0.258331,
+        0.419021,
+        0.30619,
+        0.369258,
+        0.56057
+      ]
+    },
+    {
+      "user_id": "U0412",
+      "interests": [
+        0.310525,
+        0.535881,
+        0.340225,
+        0.152013,
+        0.458946,
+        0.83203,
+        0.356102,
+        0.316499
+      ]
+    },
+    {
+      "user_id": "U0413",
+      "interests": [
+        0.34157,
+        0.653399,
+        0.345142,
+        0.438838,
+        0.167122,
+        0.920766,
+        0.378647,
+        0.162852
+      ]
+    },
+    {
+      "user_id": "U0414",
+      "interests": [
+        0.472135,
+        0.555484,
+        0.295935,
+        0.212387,
+        0.385232,
+        0.363881,
+        0.907462,
+        0.358239
+      ]
+    },
+    {
+      "user_id": "U0415",
+      "interests": [
+        0.476018,
+        0.182594,
+        0.254753,
+        0.278999,
+        0.808567,
+        0.546909,
+        0.299563,
+        0.342665
+      ]
+    },
+    {
+      "user_id": "U0416",
+      "interests": [
+        0.334468,
+        0.657731,
+        0.39354,
+        0.364219,
+        0.188256,
+        0.846733,
+        0.370143,
+        0.495516
+      ]
+    },
+    {
+      "user_id": "U0417",
+      "interests": [
+        0.250516,
+        0.363096,
+        0.260771,
+        0.333887,
+        0.498259,
+        0.273849,
+        0.646372,
+        0.853941
+      ]
+    },
+    {
+      "user_id": "U0418",
+      "interests": [
+        0.363292,
+        0.719797,
+        0.49274,
+        0.150553,
+        0.909913,
+        0.368911,
+        0.191274,
+        0.446824
+      ]
+    },
+    {
+      "user_id": "U0419",
+      "interests": [
+        0.346145,
+        0.373126,
+        0.521226,
+        0.814785,
+        0.248569,
+        0.426568,
+        0.25772,
+        0.327341
+      ]
+    },
+    {
+      "user_id": "U0420",
+      "interests": [
+        0.403539,
+        0.365598,
+        0.64913,
+        0.21147,
+        0.26568,
+        0.909451,
+        0.385366,
+        0.470657
+      ]
+    },
+    {
+      "user_id": "U0421",
+      "interests": [
+        0.46222,
+        0.337939,
+        0.267288,
+        0.424396,
+        0.894993,
+        0.583101,
+        0.442287,
+        0.25477
+      ]
+    },
+    {
+      "user_id": "U0422",
+      "interests": [
+        0.389923,
+        0.688481,
+        0.46081,
+        0.273758,
+        0.875302,
+        0.248161,
+        0.160911,
+        0.494267
+      ]
+    },
+    {
+      "user_id": "U0423",
+      "interests": [
+        0.358317,
+        0.452608,
+        0.610381,
+        0.396843,
+        0.797528,
+        0.16107,
+        0.294854,
+        0.323969
+      ]
+    },
+    {
+      "user_id": "U0424",
+      "interests": [
+        0.255811,
+        0.558042,
+        0.42473,
+        0.422227,
+        0.469674,
+        0.305321,
+        0.158727,
+        0.850011
+      ]
+    },
+    {
+      "user_id": "U0425",
+      "interests": [
+        0.33327,
+        0.421437,
+        0.200153,
+        0.45513,
+        0.437748,
+        0.611874,
+        0.386851,
+        0.894914
+      ]
+    },
+    {
+      "user_id": "U0426",
+      "interests": [
+        0.151438,
+        0.476318,
+        0.390468,
+        0.358001,
+        0.582496,
+        0.313407,
+        0.881797,
+        0.332202
+      ]
+    },
+    {
+      "user_id": "U0427",
+      "interests": [
+        0.462247,
+        0.262308,
+        0.523051,
+        0.246827,
+        0.804727,
+        0.30439,
+        0.191178,
+        0.202262
+      ]
+    },
+    {
+      "user_id": "U0428",
+      "interests": [
+        0.222302,
+        0.272611,
+        0.26147,
+        0.199545,
+        0.587748,
+        0.872653,
+        0.235689,
+        0.174935
+      ]
+    },
+    {
+      "user_id": "U0429",
+      "interests": [
+        0.659873,
+        0.386424,
+        0.187074,
+        0.16883,
+        0.917235,
+        0.212644,
+        0.358642,
+        0.357465
+      ]
+    },
+    {
+      "user_id": "U0430",
+      "interests": [
+        0.436105,
+        0.399515,
+        0.703938,
+        0.33672,
+        0.490789,
+        0.91257,
+        0.312993,
+        0.196128
+      ]
+    },
+    {
+      "user_id": "U0431",
+      "interests": [
+        0.389567,
+        0.398576,
+        0.659923,
+        0.231093,
+        0.828415,
+        0.451384,
+        0.36593,
+        0.469502
+      ]
+    },
+    {
+      "user_id": "U0432",
+      "interests": [
+        0.458841,
+        0.308649,
+        0.160592,
+        0.316367,
+        0.273004,
+        0.870888,
+        0.545479,
+        0.41878
+      ]
+    },
+    {
+      "user_id": "U0433",
+      "interests": [
+        0.85959,
+        0.264054,
+        0.377308,
+        0.427351,
+        0.336461,
+        0.290286,
+        0.714778,
+        0.367306
+      ]
+    },
+    {
+      "user_id": "U0434",
+      "interests": [
+        0.43487,
+        0.35684,
+        0.765579,
+        0.302374,
+        0.706173,
+        0.340584,
+        0.232654,
+        0.381914
+      ]
+    },
+    {
+      "user_id": "U0435",
+      "interests": [
+        0.357257,
+        0.312018,
+        0.344281,
+        0.674269,
+        0.912813,
+        0.484559,
+        0.174363,
+        0.188061
+      ]
+    },
+    {
+      "user_id": "U0436",
+      "interests": [
+        0.381058,
+        0.181687,
+        0.779843,
+        0.460542,
+        0.626251,
+        0.372646,
+        0.150065,
+        0.201354
+      ]
+    },
+    {
+      "user_id": "U0437",
+      "interests": [
+        0.218483,
+        0.388531,
+        0.946516,
+        0.349597,
+        0.469621,
+        0.588853,
+        0.480167,
+        0.302154
+      ]
+    },
+    {
+      "user_id": "U0438",
+      "interests": [
+        0.914151,
+        0.591849,
+        0.194644,
+        0.252965,
+        0.279228,
+        0.34211,
+        0.168595,
+        0.396174
+      ]
+    },
+    {
+      "user_id": "U0439",
+      "interests": [
+        0.232334,
+        0.395778,
+        0.287994,
+        0.261345,
+        0.283976,
+        0.283548,
+        0.844974,
+        0.557645
+      ]
+    },
+    {
+      "user_id": "U0440",
+      "interests": [
+        0.443987,
+        0.203994,
+        0.84734,
+        0.384523,
+        0.196997,
+        0.175111,
+        0.155498,
+        0.607347
+      ]
+    },
+    {
+      "user_id": "U0441",
+      "interests": [
+        0.610009,
+        0.295549,
+        0.30961,
+        0.426125,
+        0.36155,
+        0.298996,
+        0.212929,
+        0.86041
+      ]
+    },
+    {
+      "user_id": "U0442",
+      "interests": [
+        0.361601,
+        0.63363,
+        0.945647,
+        0.232862,
+        0.325605,
+        0.293793,
+        0.341158,
+        0.27844
+      ]
+    },
+    {
+      "user_id": "U0443",
+      "interests": [
+        0.697983,
+        0.391674,
+        0.199731,
+        0.405953,
+        0.494253,
+        0.765647,
+        0.422604,
+        0.312728
+      ]
+    },
+    {
+      "user_id": "U0444",
+      "interests": [
+        0.905705,
+        0.486144,
+        0.177329,
+        0.371791,
+        0.613774,
+        0.259375,
+        0.168471,
+        0.270241
+      ]
+    },
+    {
+      "user_id": "U0445",
+      "interests": [
+        0.406835,
+        0.297356,
+        0.486203,
+        0.632741,
+        0.895394,
+        0.162364,
+        0.473003,
+        0.412299
+      ]
+    },
+    {
+      "user_id": "U0446",
+      "interests": [
+        0.920289,
+        0.168067,
+        0.496628,
+        0.433114,
+        0.57557,
+        0.250385,
+        0.178879,
+        0.326959
+      ]
+    },
+    {
+      "user_id": "U0447",
+      "interests": [
+        0.802251,
+        0.154971,
+        0.660155,
+        0.211115,
+        0.35712,
+        0.202897,
+        0.306329,
+        0.432744
+      ]
+    },
+    {
+      "user_id": "U0448",
+      "interests": [
+        0.451705,
+        0.269997,
+        0.179541,
+        0.200775,
+        0.904074,
+        0.203953,
+        0.567589,
+        0.497755
+      ]
+    },
+    {
+      "user_id": "U0449",
+      "interests": [
+        0.2238,
+        0.407026,
+        0.270777,
+        0.374791,
+        0.810273,
+        0.66923,
+        0.20866,
+        0.289561
+      ]
+    },
+    {
+      "user_id": "U0450",
+      "interests": [
+        0.28293,
+        0.396963,
+        0.316106,
+        0.200802,
+        0.712353,
+        0.154152,
+        0.885699,
+        0.307087
+      ]
+    },
+    {
+      "user_id": "U0451",
+      "interests": [
+        0.650869,
+        0.373098,
+        0.484664,
+        0.301125,
+        0.471315,
+        0.769655,
+        0.267239,
+        0.243481
+      ]
+    },
+    {
+      "user_id": "U0452",
+      "interests": [
+        0.412182,
+        0.40701,
+        0.88456,
+        0.218224,
+        0.268092,
+        0.391597,
+        0.686338,
+        0.341664
+      ]
+    },
+    {
+      "user_id": "U0453",
+      "interests": [
+        0.881321,
+        0.687092,
+        0.226796,
+        0.249154,
+        0.217578,
+        0.158295,
+        0.182179,
+        0.478477
+      ]
+    },
+    {
+      "user_id": "U0454",
+      "interests": [
+        0.397826,
+        0.191992,
+        0.449754,
+        0.195468,
+        0.659131,
+        0.464964,
+        0.348124,
+        0.9292
+      ]
+    },
+    {
+      "user_id": "U0455",
+      "interests": [
+        0.477664,
+        0.373573,
+        0.782393,
+        0.246734,
+        0.534799,
+        0.466187,
+        0.419458,
+        0.263191
+      ]
+    },
+    {
+      "user_id": "U0456",
+      "interests": [
+        0.266429,
+        0.171021,
+        0.618411,
+        0.242633,
+        0.304201,
+        0.322103,
+        0.785688,
+        0.363606
+      ]
+    },
+    {
+      "user_id": "U0457",
+      "interests": [
+        0.839176,
+        0.375168,
+        0.469413,
+        0.40039,
+        0.18615,
+        0.175522,
+        0.699302,
+        0.237709
+      ]
+    },
+    {
+      "user_id": "U0458",
+      "interests": [
+        0.848136,
+        0.382612,
+        0.243253,
+        0.395019,
+        0.466616,
+        0.607212,
+        0.330384,
+        0.478969
+      ]
+    },
+    {
+      "user_id": "U0459",
+      "interests": [
+        0.424884,
+        0.339045,
+        0.151158,
+        0.483954,
+        0.436292,
+        0.656367,
+        0.821784,
+        0.477265
+      ]
+    },
+    {
+      "user_id": "U0460",
+      "interests": [
+        0.485588,
+        0.181733,
+        0.337119,
+        0.785324,
+        0.17816,
+        0.527866,
+        0.418278,
+        0.376727
+      ]
+    },
+    {
+      "user_id": "U0461",
+      "interests": [
+        0.393559,
+        0.663948,
+        0.788619,
+        0.275741,
+        0.179702,
+        0.371477,
+        0.407363,
+        0.19898
+      ]
+    },
+    {
+      "user_id": "U0462",
+      "interests": [
+        0.172047,
+        0.339193,
+        0.257706,
+        0.677556,
+        0.441988,
+        0.761211,
+        0.498542,
+        0.162965
+      ]
+    },
+    {
+      "user_id": "U0463",
+      "interests": [
+        0.757376,
+        0.548318,
+        0.31043,
+        0.387327,
+        0.455989,
+        0.202134,
+        0.352771,
+        0.473686
+      ]
+    },
+    {
+      "user_id": "U0464",
+      "interests": [
+        0.471307,
+        0.166031,
+        0.395454,
+        0.554138,
+        0.210287,
+        0.841237,
+        0.257568,
+        0.427794
+      ]
+    },
+    {
+      "user_id": "U0465",
+      "interests": [
+        0.187216,
+        0.324,
+        0.429711,
+        0.2272,
+        0.431559,
+        0.88568,
+        0.584847,
+        0.493767
+      ]
+    },
+    {
+      "user_id": "U0466",
+      "interests": [
+        0.198065,
+        0.442749,
+        0.427586,
+        0.41748,
+        0.659259,
+        0.267426,
+        0.192261,
+        0.833031
+      ]
+    },
+    {
+      "user_id": "U0467",
+      "interests": [
+        0.473986,
+        0.164245,
+        0.555883,
+        0.446578,
+        0.75127,
+        0.422182,
+        0.155471,
+        0.320439
+      ]
+    },
+    {
+      "user_id": "U0468",
+      "interests": [
+        0.832406,
+        0.295678,
+        0.432594,
+        0.420397,
+        0.392325,
+        0.707618,
+        0.373939,
+        0.33308
+      ]
+    },
+    {
+      "user_id": "U0469",
+      "interests": [
+        0.62604,
+        0.324961,
+        0.482604,
+        0.369517,
+        0.423904,
+        0.773502,
+        0.1516,
+        0.232474
+      ]
+    },
+    {
+      "user_id": "U0470",
+      "interests": [
+        0.887049,
+        0.338903,
+        0.226747,
+        0.419616,
+        0.713715,
+        0.246749,
+        0.217802,
+        0.428815
+      ]
+    },
+    {
+      "user_id": "U0471",
+      "interests": [
+        0.38455,
+        0.668083,
+        0.375701,
+        0.249773,
+        0.758663,
+        0.267003,
+        0.431804,
+        0.415443
+      ]
+    },
+    {
+      "user_id": "U0472",
+      "interests": [
+        0.424922,
+        0.585137,
+        0.190623,
+        0.463278,
+        0.402491,
+        0.357447,
+        0.26409,
+        0.885371
+      ]
+    },
+    {
+      "user_id": "U0473",
+      "interests": [
+        0.184322,
+        0.408212,
+        0.705577,
+        0.281436,
+        0.227232,
+        0.314847,
+        0.778988,
+        0.461671
+      ]
+    },
+    {
+      "user_id": "U0474",
+      "interests": [
+        0.197742,
+        0.401937,
+        0.69033,
+        0.491445,
+        0.7773,
+        0.194524,
+        0.392274,
+        0.170878
+      ]
+    },
+    {
+      "user_id": "U0475",
+      "interests": [
+        0.537295,
+        0.460243,
+        0.361273,
+        0.426341,
+        0.921001,
+        0.364035,
+        0.209477,
+        0.489548
+      ]
+    },
+    {
+      "user_id": "U0476",
+      "interests": [
+        0.498483,
+        0.357053,
+        0.442946,
+        0.698365,
+        0.405506,
+        0.407663,
+        0.865893,
+        0.264554
+      ]
+    },
+    {
+      "user_id": "U0477",
+      "interests": [
+        0.679604,
+        0.151777,
+        0.493064,
+        0.164021,
+        0.314728,
+        0.845854,
+        0.161767,
+        0.335893
+      ]
+    },
+    {
+      "user_id": "U0478",
+      "interests": [
+        0.234179,
+        0.34547,
+        0.615957,
+        0.406125,
+        0.482477,
+        0.196449,
+        0.768146,
+        0.376674
+      ]
+    },
+    {
+      "user_id": "U0479",
+      "interests": [
+        0.450273,
+        0.41155,
+        0.824084,
+        0.309194,
+        0.420142,
+        0.45597,
+        0.612859,
+        0.426451
+      ]
+    },
+    {
+      "user_id": "U0480",
+      "interests": [
+        0.174745,
+        0.462702,
+        0.266517,
+        0.16145,
+        0.299066,
+        0.908896,
+        0.481133,
+        0.677538
+      ]
+    },
+    {
+      "user_id": "U0481",
+      "interests": [
+        0.823114,
+        0.169184,
+        0.480863,
+        0.386129,
+        0.460792,
+        0.188838,
+        0.277957,
+        0.555053
+      ]
+    },
+    {
+      "user_id": "U0482",
+      "interests": [
+        0.561959,
+        0.221649,
+        0.493438,
+        0.233521,
+        0.941821,
+        0.317473,
+        0.478702,
+        0.353042
+      ]
+    },
+    {
+      "user_id": "U0483",
+      "interests": [
+        0.273449,
+        0.661965,
+        0.388079,
+        0.247001,
+        0.172179,
+        0.270829,
+        0.774542,
+        0.334339
+      ]
+    },
+    {
+      "user_id": "U0484",
+      "interests": [
+        0.252293,
+        0.367333,
+        0.429966,
+        0.480878,
+        0.536034,
+        0.841575,
+        0.17297,
+        0.462166
+      ]
+    },
+    {
+      "user_id": "U0485",
+      "interests": [
+        0.484819,
+        0.713915,
+        0.24658,
+        0.393979,
+        0.323715,
+        0.456248,
+        0.332241,
+        0.808634
+      ]
+    },
+    {
+      "user_id": "U0486",
+      "interests": [
+        0.602338,
+        0.305351,
+        0.37564,
+        0.252031,
+        0.878934,
+        0.455128,
+        0.231315,
+        0.481607
+      ]
+    },
+    {
+      "user_id": "U0487",
+      "interests": [
+        0.264207,
+        0.357675,
+        0.784347,
+        0.444668,
+        0.30584,
+        0.572001,
+        0.196184,
+        0.426272
+      ]
+    },
+    {
+      "user_id": "U0488",
+      "interests": [
+        0.419412,
+        0.166562,
+        0.273592,
+        0.309574,
+        0.944641,
+        0.473446,
+        0.399134,
+        0.687866
+      ]
+    },
+    {
+      "user_id": "U0489",
+      "interests": [
+        0.20372,
+        0.233267,
+        0.164403,
+        0.260819,
+        0.583389,
+        0.756938,
+        0.214574,
+        0.346871
+      ]
+    },
+    {
+      "user_id": "U0490",
+      "interests": [
+        0.338953,
+        0.206909,
+        0.814044,
+        0.472152,
+        0.520859,
+        0.324796,
+        0.200884,
+        0.310314
+      ]
+    },
+    {
+      "user_id": "U0491",
+      "interests": [
+        0.265948,
+        0.396908,
+        0.315869,
+        0.25144,
+        0.480403,
+        0.493241,
+        0.863046,
+        0.701376
+      ]
+    },
+    {
+      "user_id": "U0492",
+      "interests": [
+        0.406074,
+        0.465061,
+        0.198798,
+        0.342836,
+        0.768496,
+        0.29057,
+        0.531007,
+        0.30609
+      ]
+    },
+    {
+      "user_id": "U0493",
+      "interests": [
+        0.22775,
+        0.477483,
+        0.247275,
+        0.157892,
+        0.55889,
+        0.852358,
+        0.385045,
+        0.180582
+      ]
+    },
+    {
+      "user_id": "U0494",
+      "interests": [
+        0.480191,
+        0.467956,
+        0.820271,
+        0.201781,
+        0.448831,
+        0.715505,
+        0.280491,
+        0.249628
+      ]
+    },
+    {
+      "user_id": "U0495",
+      "interests": [
+        0.547914,
+        0.305477,
+        0.497409,
+        0.43129,
+        0.251022,
+        0.431985,
+        0.489626,
+        0.929286
+      ]
+    },
+    {
+      "user_id": "U0496",
+      "interests": [
+        0.702882,
+        0.316115,
+        0.453634,
+        0.495323,
+        0.173141,
+        0.831892,
+        0.41464,
+        0.180957
+      ]
+    },
+    {
+      "user_id": "U0497",
+      "interests": [
+        0.398586,
+        0.414335,
+        0.197924,
+        0.916917,
+        0.580783,
+        0.343853,
+        0.164782,
+        0.439187
+      ]
+    },
+    {
+      "user_id": "U0498",
+      "interests": [
+        0.159394,
+        0.150856,
+        0.241937,
+        0.618377,
+        0.833431,
+        0.315389,
+        0.378835,
+        0.46244
+      ]
+    },
+    {
+      "user_id": "U0499",
+      "interests": [
+        0.191774,
+        0.615208,
+        0.498017,
+        0.173354,
+        0.410948,
+        0.875599,
+        0.347951,
+        0.453921
+      ]
+    },
+    {
+      "user_id": "U0500",
+      "interests": [
+        0.574534,
+        0.351342,
+        0.445848,
+        0.206997,
+        0.170479,
+        0.782662,
+        0.457411,
+        0.197424
+      ]
+    },
+    {
+      "user_id": "U0501",
+      "interests": [
+        0.274595,
+        0.25145,
+        0.335364,
+        0.900526,
+        0.329853,
+        0.418255,
+        0.214137,
+        0.628742
+      ]
+    },
+    {
+      "user_id": "U0502",
+      "interests": [
+        0.389739,
+        0.255375,
+        0.389905,
+        0.390921,
+        0.183542,
+        0.353016,
+        0.594603,
+        0.853634
+      ]
+    },
+    {
+      "user_id": "U0503",
+      "interests": [
+        0.468776,
+        0.185846,
+        0.626419,
+        0.22739,
+        0.855131,
+        0.46397,
+        0.3647,
+        0.440996
+      ]
+    },
+    {
+      "user_id": "U0504",
+      "interests": [
+        0.189888,
+        0.311172,
+        0.17674,
+        0.436596,
+        0.913408,
+        0.317831,
+        0.697945,
+        0.276899
+      ]
+    },
+    {
+      "user_id": "U0505",
+      "interests": [
+        0.269716,
+        0.398463,
+        0.160066,
+        0.435101,
+        0.227825,
+        0.775069,
+        0.546044,
+        0.229301
+      ]
+    },
+    {
+      "user_id": "U0506",
+      "interests": [
+        0.761853,
+        0.177207,
+        0.421142,
+        0.415067,
+        0.164881,
+        0.187736,
+        0.543784,
+        0.329718
+      ]
+    },
+    {
+      "user_id": "U0507",
+      "interests": [
+        0.689172,
+        0.414093,
+        0.768156,
+        0.472034,
+        0.22189,
+        0.465411,
+        0.214674,
+        0.273037
+      ]
+    },
+    {
+      "user_id": "U0508",
+      "interests": [
+        0.271743,
+        0.206195,
+        0.325222,
+        0.404994,
+        0.234638,
+        0.349582,
+        0.5634,
+        0.752797
+      ]
+    },
+    {
+      "user_id": "U0509",
+      "interests": [
+        0.465581,
+        0.867876,
+        0.607933,
+        0.18454,
+        0.224905,
+        0.326468,
+        0.397715,
+        0.278262
+      ]
+    },
+    {
+      "user_id": "U0510",
+      "interests": [
+        0.274188,
+        0.672455,
+        0.224996,
+        0.229644,
+        0.189496,
+        0.494614,
+        0.193265,
+        0.777182
+      ]
+    },
+    {
+      "user_id": "U0511",
+      "interests": [
+        0.164213,
+        0.26484,
+        0.190503,
+        0.249264,
+        0.578118,
+        0.860783,
+        0.491663,
+        0.305385
+      ]
+    },
+    {
+      "user_id": "U0512",
+      "interests": [
+        0.174363,
+        0.65171,
+        0.316487,
+        0.387696,
+        0.212754,
+        0.499553,
+        0.837612,
+        0.18681
+      ]
+    },
+    {
+      "user_id": "U0513",
+      "interests": [
+        0.868992,
+        0.356695,
+        0.718132,
+        0.473852,
+        0.492249,
+        0.172649,
+        0.491323,
+        0.268521
+      ]
+    },
+    {
+      "user_id": "U0514",
+      "interests": [
+        0.845165,
+        0.247481,
+        0.399723,
+        0.353672,
+        0.24554,
+        0.426322,
+        0.640633,
+        0.290082
+      ]
+    },
+    {
+      "user_id": "U0515",
+      "interests": [
+        0.247612,
+        0.4188,
+        0.187813,
+        0.76057,
+        0.533646,
+        0.36993,
+        0.197113,
+        0.184861
+      ]
+    },
+    {
+      "user_id": "U0516",
+      "interests": [
+        0.283922,
+        0.387722,
+        0.203458,
+        0.367688,
+        0.183717,
+        0.908546,
+        0.413063,
+        0.560386
+      ]
+    },
+    {
+      "user_id": "U0517",
+      "interests": [
+        0.241583,
+        0.270265,
+        0.450885,
+        0.582912,
+        0.483403,
+        0.826726,
+        0.300642,
+        0.470229
+      ]
+    },
+    {
+      "user_id": "U0518",
+      "interests": [
+        0.161501,
+        0.344833,
+        0.847491,
+        0.256066,
+        0.541876,
+        0.322018,
+        0.197071,
+        0.400503
+      ]
+    },
+    {
+      "user_id": "U0519",
+      "interests": [
+        0.389881,
+        0.350274,
+        0.316569,
+        0.449023,
+        0.590553,
+        0.873388,
+        0.323142,
+        0.489805
+      ]
+    },
+    {
+      "user_id": "U0520",
+      "interests": [
+        0.159851,
+        0.165791,
+        0.589029,
+        0.272107,
+        0.40972,
+        0.159415,
+        0.46197,
+        0.76947
+      ]
+    },
+    {
+      "user_id": "U0521",
+      "interests": [
+        0.381434,
+        0.236665,
+        0.753942,
+        0.357386,
+        0.585223,
+        0.172925,
+        0.256719,
+        0.268158
+      ]
+    },
+    {
+      "user_id": "U0522",
+      "interests": [
+        0.348817,
+        0.465493,
+        0.243317,
+        0.393585,
+        0.864508,
+        0.495018,
+        0.282208,
+        0.681665
+      ]
+    },
+    {
+      "user_id": "U0523",
+      "interests": [
+        0.919467,
+        0.325969,
+        0.417716,
+        0.268839,
+        0.36519,
+        0.277167,
+        0.67743,
+        0.323933
+      ]
+    },
+    {
+      "user_id": "U0524",
+      "interests": [
+        0.250574,
+        0.166636,
+        0.49868,
+        0.29071,
+        0.587368,
+        0.410011,
+        0.768947,
+        0.445465
+      ]
+    },
+    {
+      "user_id": "U0525",
+      "interests": [
+        0.790015,
+        0.223409,
+        0.428478,
+        0.378038,
+        0.255646,
+        0.431444,
+        0.60046,
+        0.338982
+      ]
+    },
+    {
+      "user_id": "U0526",
+      "interests": [
+        0.417205,
+        0.21321,
+        0.156511,
+        0.613459,
+        0.451948,
+        0.898442,
+        0.224533,
+        0.486741
+      ]
+    },
+    {
+      "user_id": "U0527",
+      "interests": [
+        0.365048,
+        0.419192,
+        0.301804,
+        0.348141,
+        0.657061,
+        0.332794,
+        0.277496,
+        0.780095
+      ]
+    },
+    {
+      "user_id": "U0528",
+      "interests": [
+        0.261529,
+        0.440575,
+        0.870246,
+        0.221245,
+        0.601173,
+        0.438299,
+        0.376115,
+        0.239756
+      ]
+    },
+    {
+      "user_id": "U0529",
+      "interests": [
+        0.777286,
+        0.43953,
+        0.571679,
+        0.345939,
+        0.302647,
+        0.376423,
+        0.162951,
+        0.205775
+      ]
+    },
+    {
+      "user_id": "U0530",
+      "interests": [
+        0.211595,
+        0.448382,
+        0.487325,
+        0.320045,
+        0.700115,
+        0.450854,
+        0.923434,
+        0.36056
+      ]
+    },
+    {
+      "user_id": "U0531",
+      "interests": [
+        0.380101,
+        0.181607,
+        0.685796,
+        0.854392,
+        0.199196,
+        0.189176,
+        0.407068,
+        0.476527
+      ]
+    },
+    {
+      "user_id": "U0532",
+      "interests": [
+        0.238133,
+        0.459598,
+        0.233327,
+        0.192797,
+        0.432341,
+        0.26525,
+        0.567188,
+        0.899675
+      ]
+    },
+    {
+      "user_id": "U0533",
+      "interests": [
+        0.604756,
+        0.489473,
+        0.303816,
+        0.813298,
+        0.356318,
+        0.321626,
+        0.281147,
+        0.482049
+      ]
+    },
+    {
+      "user_id": "U0534",
+      "interests": [
+        0.457802,
+        0.47794,
+        0.277049,
+        0.400485,
+        0.437478,
+        0.918295,
+        0.488382,
+        0.652445
+      ]
+    },
+    {
+      "user_id": "U0535",
+      "interests": [
+        0.426081,
+        0.233887,
+        0.343455,
+        0.258244,
+        0.485469,
+        0.691529,
+        0.434288,
+        0.923391
+      ]
+    },
+    {
+      "user_id": "U0536",
+      "interests": [
+        0.287541,
+        0.492297,
+        0.933178,
+        0.181588,
+        0.437948,
+        0.232411,
+        0.223635,
+        0.646271
+      ]
+    },
+    {
+      "user_id": "U0537",
+      "interests": [
+        0.292201,
+        0.161859,
+        0.453256,
+        0.438119,
+        0.479173,
+        0.695352,
+        0.294536,
+        0.893477
+      ]
+    },
+    {
+      "user_id": "U0538",
+      "interests": [
+        0.394469,
+        0.327217,
+        0.27315,
+        0.360741,
+        0.4347,
+        0.648319,
+        0.76042,
+        0.159573
+      ]
+    },
+    {
+      "user_id": "U0539",
+      "interests": [
+        0.197632,
+        0.290232,
+        0.369904,
+        0.259803,
+        0.178781,
+        0.916124,
+        0.672633,
+        0.489383
+      ]
+    },
+    {
+      "user_id": "U0540",
+      "interests": [
+        0.427425,
+        0.26179,
+        0.317428,
+        0.40731,
+        0.602899,
+        0.390613,
+        0.789733,
+        0.429835
+      ]
+    },
+    {
+      "user_id": "U0541",
+      "interests": [
+        0.480665,
+        0.944826,
+        0.22857,
+        0.481838,
+        0.473089,
+        0.376487,
+        0.36932,
+        0.559653
+      ]
+    },
+    {
+      "user_id": "U0542",
+      "interests": [
+        0.703998,
+        0.300116,
+        0.241055,
+        0.181171,
+        0.278772,
+        0.837032,
+        0.191073,
+        0.401504
+      ]
+    },
+    {
+      "user_id": "U0543",
+      "interests": [
+        0.191479,
+        0.399747,
+        0.21669,
+        0.451678,
+        0.921268,
+        0.250787,
+        0.640017,
+        0.19557
+      ]
+    },
+    {
+      "user_id": "U0544",
+      "interests": [
+        0.387016,
+        0.656853,
+        0.292983,
+        0.20108,
+        0.251568,
+        0.24163,
+        0.366188,
+        0.823928
+      ]
+    },
+    {
+      "user_id": "U0545",
+      "interests": [
+        0.53175,
+        0.263136,
+        0.392558,
+        0.390398,
+        0.769056,
+        0.397959,
+        0.407636,
+        0.239679
+      ]
+    },
+    {
+      "user_id": "U0546",
+      "interests": [
+        0.467879,
+        0.580501,
+        0.873932,
+        0.488523,
+        0.359381,
+        0.411885,
+        0.165929,
+        0.23878
+      ]
+    },
+    {
+      "user_id": "U0547",
+      "interests": [
+        0.48882,
+        0.345846,
+        0.626085,
+        0.813463,
+        0.326311,
+        0.475614,
+        0.457264,
+        0.196172
+      ]
+    },
+    {
+      "user_id": "U0548",
+      "interests": [
+        0.872586,
+        0.672313,
+        0.455088,
+        0.442181,
+        0.411738,
+        0.474183,
+        0.249024,
+        0.456928
+      ]
+    },
+    {
+      "user_id": "U0549",
+      "interests": [
+        0.462435,
+        0.26044,
+        0.760644,
+        0.549724,
+        0.202943,
+        0.448562,
+        0.380097,
+        0.429377
+      ]
+    },
+    {
+      "user_id": "U0550",
+      "interests": [
+        0.618598,
+        0.84704,
+        0.30275,
+        0.498321,
+        0.474522,
+        0.164277,
+        0.274782,
+        0.39816
+      ]
+    },
+    {
+      "user_id": "U0551",
+      "interests": [
+        0.193279,
+        0.182752,
+        0.453861,
+        0.213229,
+        0.208903,
+        0.328058,
+        0.867135,
+        0.636709
+      ]
+    },
+    {
+      "user_id": "U0552",
+      "interests": [
+        0.349776,
+        0.295747,
+        0.176892,
+        0.418889,
+        0.598834,
+        0.460579,
+        0.159087,
+        0.886128
+      ]
+    },
+    {
+      "user_id": "U0553",
+      "interests": [
+        0.442942,
+        0.203821,
+        0.178372,
+        0.440745,
+        0.380839,
+        0.751161,
+        0.484321,
+        0.713954
+      ]
+    },
+    {
+      "user_id": "U0554",
+      "interests": [
+        0.26372,
+        0.406041,
+        0.407012,
+        0.485091,
+        0.349205,
+        0.814634,
+        0.167039,
+        0.531107
+      ]
+    },
+    {
+      "user_id": "U0555",
+      "interests": [
+        0.905899,
+        0.2896,
+        0.212304,
+        0.487767,
+        0.45293,
+        0.181216,
+        0.448321,
+        0.576987
+      ]
+    },
+    {
+      "user_id": "U0556",
+      "interests": [
+        0.192211,
+        0.321796,
+        0.301325,
+        0.432224,
+        0.622531,
+        0.389737,
+        0.916411,
+        0.382932
+      ]
+    },
+    {
+      "user_id": "U0557",
+      "interests": [
+        0.316754,
+        0.34707,
+        0.298075,
+        0.414772,
+        0.758088,
+        0.364854,
+        0.301937,
+        0.588349
+      ]
+    },
+    {
+      "user_id": "U0558",
+      "interests": [
+        0.390183,
+        0.549721,
+        0.323363,
+        0.370346,
+        0.845522,
+        0.251746,
+        0.303074,
+        0.467523
+      ]
+    },
+    {
+      "user_id": "U0559",
+      "interests": [
+        0.768897,
+        0.333082,
+        0.253419,
+        0.166705,
+        0.176786,
+        0.165783,
+        0.187671,
+        0.652171
+      ]
+    },
+    {
+      "user_id": "U0560",
+      "interests": [
+        0.239201,
+        0.695351,
+        0.326206,
+        0.189877,
+        0.766658,
+        0.212843,
+        0.213773,
+        0.287535
+      ]
+    },
+    {
+      "user_id": "U0561",
+      "interests": [
+        0.309249,
+        0.384591,
+        0.899406,
+        0.242776,
+        0.488352,
+        0.640811,
+        0.215517,
+        0.214781
+      ]
+    },
+    {
+      "user_id": "U0562",
+      "interests": [
+        0.617344,
+        0.152046,
+        0.190837,
+        0.210107,
+        0.316992,
+        0.392132,
+        0.454073,
+        0.870377
+      ]
+    },
+    {
+      "user_id": "U0563",
+      "interests": [
+        0.276255,
+        0.385831,
+        0.391603,
+        0.288249,
+        0.25593,
+        0.753177,
+        0.154857,
+        0.714104
+      ]
+    },
+    {
+      "user_id": "U0564",
+      "interests": [
+        0.377018,
+        0.524363,
+        0.302526,
+        0.369121,
+        0.426504,
+        0.21682,
+        0.844798,
+        0.312199
+      ]
+    },
+    {
+      "user_id": "U0565",
+      "interests": [
+        0.521575,
+        0.760184,
+        0.315021,
+        0.450929,
+        0.354829,
+        0.220468,
+        0.349301,
+        0.441843
+      ]
+    },
+    {
+      "user_id": "U0566",
+      "interests": [
+        0.49282,
+        0.447016,
+        0.407977,
+        0.358544,
+        0.344007,
+        0.868208,
+        0.642299,
+        0.320135
+      ]
+    },
+    {
+      "user_id": "U0567",
+      "interests": [
+        0.320766,
+        0.400002,
+        0.334908,
+        0.297702,
+        0.260548,
+        0.844668,
+        0.618958,
+        0.295998
+      ]
+    },
+    {
+      "user_id": "U0568",
+      "interests": [
+        0.39413,
+        0.157282,
+        0.64042,
+        0.21727,
+        0.270347,
+        0.231236,
+        0.226896,
+        0.817831
+      ]
+    },
+    {
+      "user_id": "U0569",
+      "interests": [
+        0.195905,
+        0.252688,
+        0.398985,
+        0.485931,
+        0.688906,
+        0.385588,
+        0.909951,
+        0.42859
+      ]
+    },
+    {
+      "user_id": "U0570",
+      "interests": [
+        0.412239,
+        0.561887,
+        0.195184,
+        0.219819,
+        0.362012,
+        0.81073,
+        0.295595,
+        0.497819
+      ]
+    },
+    {
+      "user_id": "U0571",
+      "interests": [
+        0.873513,
+        0.544138,
+        0.205512,
+        0.439782,
+        0.46306,
+        0.16119,
+        0.172283,
+        0.300717
+      ]
+    },
+    {
+      "user_id": "U0572",
+      "interests": [
+        0.269113,
+        0.883897,
+        0.661281,
+        0.4572,
+        0.243622,
+        0.202912,
+        0.391547,
+        0.330386
+      ]
+    },
+    {
+      "user_id": "U0573",
+      "interests": [
+        0.309997,
+        0.444559,
+        0.541082,
+        0.187062,
+        0.3637,
+        0.423755,
+        0.481584,
+        0.758394
+      ]
+    },
+    {
+      "user_id": "U0574",
+      "interests": [
+        0.468845,
+        0.204961,
+        0.252243,
+        0.304531,
+        0.327064,
+        0.816922,
+        0.184753,
+        0.547554
+      ]
+    },
+    {
+      "user_id": "U0575",
+      "interests": [
+        0.295512,
+        0.419162,
+        0.592129,
+        0.433201,
+        0.269462,
+        0.326758,
+        0.900969,
+        0.280353
+      ]
+    },
+    {
+      "user_id": "U0576",
+      "interests": [
+        0.592355,
+        0.297603,
+        0.229864,
+        0.430619,
+        0.294693,
+        0.908921,
+        0.310564,
+        0.448337
+      ]
+    },
+    {
+      "user_id": "U0577",
+      "interests": [
+        0.901838,
+        0.432186,
+        0.652035,
+        0.179672,
+        0.260182,
+        0.493681,
+        0.207514,
+        0.171514
+      ]
+    },
+    {
+      "user_id": "U0578",
+      "interests": [
+        0.170233,
+        0.371063,
+        0.399679,
+        0.381127,
+        0.331922,
+        0.860722,
+        0.290701,
+        0.580865
+      ]
+    },
+    {
+      "user_id": "U0579",
+      "interests": [
+        0.152766,
+        0.247923,
+        0.334727,
+        0.472158,
+        0.395103,
+        0.306166,
+        0.907668,
+        0.650407
+      ]
+    },
+    {
+      "user_id": "U0580",
+      "interests": [
+        0.423547,
+        0.291577,
+        0.219054,
+        0.255536,
+        0.16294,
+        0.775201,
+        0.403785,
+        0.718385
+      ]
+    },
+    {
+      "user_id": "U0581",
+      "interests": [
+        0.665302,
+        0.332468,
+        0.904832,
+        0.20601,
+        0.159762,
+        0.42881,
+        0.357376,
+        0.234469
+      ]
+    },
+    {
+      "user_id": "U0582",
+      "interests": [
+        0.610629,
+        0.280543,
+        0.369446,
+        0.274066,
+        0.166707,
+        0.377837,
+        0.193662,
+        0.897372
+      ]
+    },
+    {
+      "user_id": "U0583",
+      "interests": [
+        0.49615,
+        0.347959,
+        0.463019,
+        0.369711,
+        0.336651,
+        0.662971,
+        0.272618,
+        0.906958
+      ]
+    },
+    {
+      "user_id": "U0584",
+      "interests": [
+        0.331883,
+        0.236672,
+        0.264746,
+        0.353829,
+        0.437995,
+        0.915688,
+        0.536389,
+        0.399074
+      ]
+    },
+    {
+      "user_id": "U0585",
+      "interests": [
+        0.849765,
+        0.306157,
+        0.279253,
+        0.334189,
+        0.355884,
+        0.331631,
+        0.288174,
+        0.604684
+      ]
+    },
+    {
+      "user_id": "U0586",
+      "interests": [
+        0.321339,
+        0.490645,
+        0.438334,
+        0.200521,
+        0.922654,
+        0.398903,
+        0.195285,
+        0.543612
+      ]
+    },
+    {
+      "user_id": "U0587",
+      "interests": [
+        0.411274,
+        0.758056,
+        0.279266,
+        0.483138,
+        0.550661,
+        0.293017,
+        0.192303,
+        0.350118
+      ]
+    },
+    {
+      "user_id": "U0588",
+      "interests": [
+        0.256141,
+        0.320074,
+        0.793116,
+        0.199749,
+        0.356368,
+        0.167028,
+        0.462989,
+        0.683825
+      ]
+    },
+    {
+      "user_id": "U0589",
+      "interests": [
+        0.641142,
+        0.454649,
+        0.296151,
+        0.350571,
+        0.894007,
+        0.465101,
+        0.423472,
+        0.31633
+      ]
+    },
+    {
+      "user_id": "U0590",
+      "interests": [
+        0.311328,
+        0.307475,
+        0.307176,
+        0.599079,
+        0.263826,
+        0.429934,
+        0.796564,
+        0.29337
+      ]
+    },
+    {
+      "user_id": "U0591",
+      "interests": [
+        0.461515,
+        0.407569,
+        0.376071,
+        0.453084,
+        0.862209,
+        0.350198,
+        0.428656,
+        0.544756
+      ]
+    },
+    {
+      "user_id": "U0592",
+      "interests": [
+        0.366546,
+        0.555949,
+        0.168506,
+        0.349586,
+        0.937236,
+        0.316542,
+        0.463902,
+        0.192099
+      ]
+    },
+    {
+      "user_id": "U0593",
+      "interests": [
+        0.922395,
+        0.396966,
+        0.46068,
+        0.30548,
+        0.432422,
+        0.362399,
+        0.524653,
+        0.165744
+      ]
+    },
+    {
+      "user_id": "U0594",
+      "interests": [
+        0.450877,
+        0.261084,
+        0.581359,
+        0.190126,
+        0.767926,
+        0.208855,
+        0.200412,
+        0.239444
+      ]
+    },
+    {
+      "user_id": "U0595",
+      "interests": [
+        0.365066,
+        0.685548,
+        0.15951,
+        0.825103,
+        0.286479,
+        0.262015,
+        0.294488,
+        0.263476
+      ]
+    },
+    {
+      "user_id": "U0596",
+      "interests": [
+        0.831415,
+        0.35511,
+        0.616834,
+        0.413336,
+        0.284767,
+        0.190278,
+        0.171221,
+        0.312688
+      ]
+    },
+    {
+      "user_id": "U0597",
+      "interests": [
+        0.460155,
+        0.536782,
+        0.487216,
+        0.831349,
+        0.236211,
+        0.344148,
+        0.424825,
+        0.256614
+      ]
+    },
+    {
+      "user_id": "U0598",
+      "interests": [
+        0.488769,
+        0.61293,
+        0.494858,
+        0.423708,
+        0.338137,
+        0.7502,
+        0.469022,
+        0.30811
+      ]
+    },
+    {
+      "user_id": "U0599",
+      "interests": [
+        0.490229,
+        0.637032,
+        0.476727,
+        0.318765,
+        0.359254,
+        0.443821,
+        0.876441,
+        0.272996
+      ]
+    },
+    {
+      "user_id": "U0600",
+      "interests": [
+        0.642089,
+        0.347079,
+        0.255223,
+        0.288357,
+        0.836392,
+        0.198878,
+        0.344768,
+        0.24781
+      ]
+    }
+  ]
+}
