@@ -59,6 +59,11 @@ REQUIRED_FILES = (
 )
 OPTIONAL_FILES = (
     "07_final_report.md",
+    "run_report_extensions.py",
+    "artifacts/report_extensions/fixed_policy_sensitivity.csv",
+    "artifacts/report_extensions/feedback_seed_replay.csv",
+    "artifacts/report_extensions/preference_cohorts.csv",
+    "submission/仿真数据.csv",
     "artifacts/part7/recommendation_comparison.png",
     "artifacts/part7/xuetangx_course_score.png",
     "artifacts/part8/项目全过程演示.mp4",

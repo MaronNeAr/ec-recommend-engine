@@ -6,9 +6,10 @@
 | --- | --- |
 | 图文报告 | [PDF](submission/深度强化学习_期末项目报告.pdf) · [可编辑 Word](submission/深度强化学习_期末项目报告.docx) |
 | 代码使用说明 | [README](README.md)，原型操作见 [网页原型说明](06_interface_demo.md) |
-| 仿真数据 | [simulation_data.json](data/simulation_data.json)，240 件商品、8 个品类、600 名虚拟用户 |
+| 仿真数据 | [训练用 JSON](data/simulation_data.json) · [查阅用 CSV](submission/仿真数据.csv)，240 件商品、8 个品类、600 名虚拟用户 |
 | 种子 42 的基准模型与日志 | [artifacts/part3](artifacts/part3)，三种算法各有 `checkpoint.pt`、`training.csv` 和 `summary.json` |
 | 扩展训练与评估 | [artifacts/part5](artifacts/part5)，包括种子 43–46 的 12 个模型及各自日志、[评估协议](artifacts/part5/protocol.json)、[逐种子数据](artifacts/part5/per_seed_metrics.csv)和[汇总](artifacts/part5/aggregate_metrics.csv) |
+| 报告补充实验 | [固定轨迹奖惩敏感性](artifacts/report_extensions/fixed_policy_sensitivity.csv) · [反馈种子复算](artifacts/report_extensions/feedback_seed_replay.csv) · [主偏好分组](artifacts/report_extensions/preference_cohorts.csv) |
 | 图表与截图 | [五种子训练曲线](artifacts/part5/training_curves.svg)、[报告图 2](artifacts/part7/recommendation_comparison.png)、[网页推荐对比](artifacts/part6/demo_comparison.png)、[训练回放](artifacts/part6/demo_training.png)、[学堂在线课程成绩页](artifacts/part7/xuetangx_course_score.png) |
 | 运行截图与视频 | [实际运行截图](artifacts/part8/screenshots/)、[全过程演示（2 分 34 秒）](artifacts/part8/项目全过程演示.mp4) |
 | 文件校验 | `SHA256SUMS`，以包内项目根目录为相对路径起点 |
@@ -27,6 +28,8 @@ python run_evaluation.py --output-dir reproduced/evaluation
 ```
 
 环境验证和测试会检查重置、随机种子、疲劳、动作掩码、PPO-Clip 梯度及评估指标。评估入口加载包内 checkpoint，重新生成汇总、逐种子数据和协议。复测输出写在 `reproduced/evaluation/`，包内原始结果保存在 `artifacts/part5/`。
+
+运行 `python run_report_extensions.py --output-dir reproduced/report_extensions` 可重算扩写报告中的补充实验。脚本加载原有 15 个 checkpoint，复现原始反馈种子的评估值，再对固定曝光路径改变疲劳惩罚或反馈种子，并按主偏好分组汇总。
 
 ```sh
 python demo_server.py
