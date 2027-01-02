@@ -561,7 +561,7 @@ python demo_server.py
 
 ![图 7　种子 42 的 TRPO 训练输出。](artifacts/part8/screenshots/05_trpo_training.png)
 
-## 10 个人工作与工具使用声明
+## 10 个人工作与技术工具
 
 ### 10.1 选课学生与实际工作
 
@@ -571,13 +571,9 @@ python demo_server.py
 | --- | --- | --- |
 | 提交人 | 马龙（26263050035） | 报告全文与附录的汇总、提交 |
 
-### 10.2 数据、框架与工具使用
+### 10.2 数据来源与开发工具
 
 商品目录和购买热度代理取自 UCI Online Retail 公开数据，使用时遵循其署名许可。PyTorch 负责张量运算、前向计算、自动求导和优化步骤，目标函数、样本收集、掩码、更新流程和 KL 搜索可在项目源码中查阅。标准库用于读取 JSON 和日志、生成随机序列及打包。网页交互用浏览器验证，训练曲线直接由日志生成，Word 和 PDF 使用同一份正文。
-
-Codex 参与了题目梳理、模型与数据处理设计、训练代码及 PPO-Clip 算子实现、测试和训练、实验协议制定及结果解释。网页实现、绘图与报告整理也使用了 Codex。项目归档中的源码、模型、测试记录和日志可用于逐项核对这些工作。有工具参与的环节按协作工作记录。
-
-固定曝光路径的补充实验使用 Codex 协助编写复算脚本、检查归档和核对表格。两轮文字修订和排版同样使用了 Codex。
 
 ## 11 结论与后续检验
 
@@ -598,6 +594,12 @@ John Schulman, Philipp Moritz, Sergey Levine, Michael Jordan, and Pieter Abbeel.
 John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal Policy Optimization Algorithms. arXiv:1707.06347, 2017.
 
 John Schulman, Sergey Levine, Pieter Abbeel, Michael Jordan, and Philipp Moritz. Trust Region Policy Optimization. Proceedings of the 32nd International Conference on Machine Learning. PMLR 37, 2015, 1889–1897.
+
+## 工具使用声明
+
+Codex 参与了题目梳理、模型与数据处理设计、训练代码及 PPO-Clip 算子实现、测试和训练、实验协议制定及结果解释。网页实现、绘图与报告整理也使用了 Codex。项目归档中的源码、模型、测试记录和日志可用于逐项核对这些工作。有工具参与的环节按协作工作记录。
+
+固定曝光路径的补充实验使用 Codex 协助编写复算脚本、检查归档和核对表格。两轮文字修订和排版同样使用了 Codex。
 
 ## 附录 A　学堂在线课程成绩截图
 
