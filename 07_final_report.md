@@ -595,12 +595,6 @@ John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. P
 
 John Schulman, Sergey Levine, Pieter Abbeel, Michael Jordan, and Philipp Moritz. Trust Region Policy Optimization. Proceedings of the 32nd International Conference on Machine Learning. PMLR 37, 2015, 1889–1897.
 
-## 工具使用声明
-
-Codex 参与了题目梳理、模型与数据处理设计、训练代码及 PPO-Clip 算子实现、测试和训练、实验协议制定及结果解释。网页实现、绘图与报告整理也使用了 Codex。项目归档中的源码、模型、测试记录和日志可用于逐项核对这些工作。有工具参与的环节按协作工作记录。
-
-固定曝光路径的补充实验使用 Codex 协助编写复算脚本、检查归档和核对表格。两轮文字修订和排版同样使用了 Codex。
-
 ## 附录 A　学堂在线课程成绩截图
 
 学堂在线《深度强化学习导论（2026 秋）》成绩页显示得分 89.71 分，满分 100 分。
