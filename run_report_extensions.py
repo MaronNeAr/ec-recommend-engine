@@ -6,6 +6,7 @@ import argparse
 import csv
 from collections import defaultdict
 from dataclasses import dataclass
+from itertools import combinations
 from math import fsum, isclose
 from pathlib import Path
 from random import Random
@@ -20,6 +21,7 @@ from train import split_users
 
 FATIGUE_PENALTIES = (0.0, 0.3, 0.6, 0.9)
 FEEDBACK_SEEDS = tuple(range(2027, 2037))
+PHASE_LENGTH = 5
 
 
 @dataclass(frozen=True)
@@ -77,6 +79,14 @@ def main() -> None:
         category = env.categories[max(range(len(interests)), key=interests.__getitem__)]
         start = position * env.horizon
         cohorts[category].extend(range(start, start + env.horizon))
+    phases = {
+        start: [
+            session * env.horizon + step
+            for session in range(sessions)
+            for step in range(start, min(start + PHASE_LENGTH, env.horizon))
+        ]
+        for start in range(0, env.horizon, PHASE_LENGTH)
+    }
     feedback = {seed: feedback_draws(seed, sessions, env.horizon) for seed in FEEDBACK_SEEDS}
     with (ROOT / "artifacts" / "part5" / "per_seed_metrics.csv").open(newline="", encoding="utf-8") as stream:
         archived = {(row["policy"], row["training_seed"]): row for row in csv.DictReader(stream)}
@@ -84,8 +94,11 @@ def main() -> None:
     sensitivity = []
     replay = []
     cohorts_report = []
+    phase_report = []
+    pairing_report = []
     for seed in TRAINING_SEEDS:
         path = ROOT / "artifacts" / ("part3" if seed == 42 else f"part5/seeds/{seed}")
+        default_probabilities = {}
         for algorithm in ALGORITHMS:
             exposures = collect_exposures(env, users, path / algorithm / "checkpoint.pt")
             original = archived[(algorithm, str(seed))]
@@ -101,6 +114,7 @@ def main() -> None:
                     "floor_share": probabilities.count(0.02) / len(probabilities),
                 })
                 if penalty == 0.6:
+                    default_probabilities[algorithm] = probabilities
                     if default_draws != float(original["mean_episode_return"]) or not isclose(
                         expected / env.horizon, float(original["mean_expected_step_reward"]), abs_tol=1e-12,
                     ):
@@ -122,14 +136,48 @@ def main() -> None:
                             ) / count,
                             "mean_exposure_fatigue": fsum(exposures[i].fatigue for i in indices) / len(indices),
                         })
+                    for start, indices in phases.items():
+                        phase_report.append({
+                            "policy": algorithm, "training_seed": seed, "first_step": start + 1,
+                            "last_step": min(start + PHASE_LENGTH, env.horizon), "sessions": sessions,
+                            "expected_clicks_per_session": fsum(probabilities[i] for i in indices) / sessions,
+                            "sampled_clicks_per_session": sum(
+                                feedback[2027][i] < probabilities[i] for i in indices
+                            ) / sessions,
+                            "mean_exposure_fatigue": fsum(exposures[i].fatigue for i in indices) / len(indices),
+                            "mean_base_probability": fsum(exposures[i].base_probability for i in indices) / len(indices),
+                        })
+        for left, right in combinations(ALGORITHMS, 2):
+            left_probabilities = default_probabilities[left]
+            right_probabilities = default_probabilities[right]
+            differences = [
+                second - first
+                for first, second in zip(left_probabilities, right_probabilities, strict=True)
+            ]
+            pairing_report.append({
+                "left_policy": left, "right_policy": right, "training_seed": seed,
+                "sessions": sessions, "exposures": len(differences),
+                "expected_difference": fsum(differences) / sessions,
+                "sampled_difference": clicks_for(right_probabilities, feedback[2027], sessions)
+                - clicks_for(left_probabilities, feedback[2027], sessions),
+                "expected_discordant_steps": fsum(abs(delta) for delta in differences),
+                "variance_shared_feedback": fsum(abs(delta) - delta ** 2 for delta in differences) / sessions ** 2,
+                "variance_independent_feedback": fsum(
+                    probability * (1 - probability)
+                    for probability in (*left_probabilities, *right_probabilities)
+                ) / sessions ** 2,
+            })
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     write_csv(args.output_dir / "fixed_policy_sensitivity.csv", sensitivity)
     write_csv(args.output_dir / "feedback_seed_replay.csv", replay)
     write_csv(args.output_dir / "preference_cohorts.csv", cohorts_report)
+    write_csv(args.output_dir / "session_phase_metrics.csv", phase_report)
+    write_csv(args.output_dir / "paired_feedback_variance.csv", pairing_report)
     print(
         f"Verified the 15 archived defaults; wrote {len(sensitivity)} sensitivity, "
-        f"{len(replay)} replay, and {len(cohorts_report)} cohort rows."
+        f"{len(replay)} replay, {len(cohorts_report)} cohort, {len(phase_report)} phase, "
+        f"and {len(pairing_report)} paired-feedback rows."
     )
 
 
